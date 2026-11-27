@@ -17,6 +17,7 @@ export const conn = {
 };
 
 export function saveConn(values) {
+  if ("token" in values) values.token = (values.token || "").replace(/[\s\u200b-\u200d\u2060\ufeff"'`\u201c\u201d\u2018\u2019]/g, "");
   Object.assign(conn, values);
   for (const k of ["token", "owner", "repo", "branch", "apiBase"]) if (k in values) ls.set(k, values[k]);
 }
@@ -38,15 +39,22 @@ export class GHError extends Error {
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export async function api(method, path, body, { accept } = {}) {
-  const url = path.startsWith("http") ? path : conn.apiBase + path;
-  const headers = { Accept: accept || "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" };
+  let url = path.startsWith("http") ? path : conn.apiBase + path;
+  // Unique query string instead of cache headers: keeps every request a "simple" CORS request apart from Authorization.
+  if (method === "GET") url += (url.includes("?") ? "&" : "?") + "_=" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  const headers = { Accept: accept || "application/vnd.github+json" };
   if (conn.token) headers.Authorization = `Bearer ${conn.token}`;
   if (body !== undefined) headers["Content-Type"] = "application/json";
   let res;
   try {
-    res = await fetch(url, { method, headers, cache: "no-store", body: body !== undefined ? JSON.stringify(body) : undefined });
+    res = await fetch(url, { method, headers, body: body !== undefined ? JSON.stringify(body) : undefined });
   } catch (e) {
-    throw new GHError(0, "Could not reach GitHub. Check your internet connection.");
+    if (conn.token && !/^[\x21-\x7e]+$/.test(conn.token)) {
+      throw new GHError(0, "The token contains characters a GitHub token can\u2019t have (spaces, quotes or hidden characters). Copy it again from GitHub and paste it.");
+    }
+    let host = "api.github.com";
+    try { host = new URL(url).host; } catch { /* keep default */ }
+    throw new GHError(0, `Could not reach GitHub (${host}) from this browser. Company networks and VPNs sometimes block it: open https://${host} in a new tab \u2013 if that page doesn\u2019t load either, try another network (e.g. a phone hotspot) or ask IT to allow ${host}.`);
   }
   if (res.status === 204) return null;
   const text = await res.text();

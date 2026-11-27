@@ -1,6 +1,6 @@
 // Shared state, saving, and small UI helpers.
 import * as GH from "./github.js";
-import { Lib, UserError, lastIssue } from "./model.js";
+import { Lib, UserError, lastIssue, ensureCodes } from "./model.js";
 import { build } from "./doc.js";
 import { esc, sha256 } from "./textutil.js";
 
@@ -101,6 +101,15 @@ export async function load() {
   const [L, P] = await Promise.all([GH.readJSON("library.json", head), GH.readJSON("products.json", head)]);
   if (!L || !P) return false;
   await setData(L, P, head);
+  // One-time upgrade: give every section an abbreviation and every phrase a code (SECTION-SUBSECTION-NN).
+  if (ensureCodes(structuredClone(L))) {
+    try {
+      await save("Add phrase codes (section-subsection-number) and section abbreviations", (L2) => { ensureCodes(L2); }, "Adding phrase codes\u2026");
+    } catch (e) {
+      console.warn("Could not save phrase codes; showing them for this session only.", e);
+      const L3 = structuredClone(L); ensureCodes(L3); await setData(L3, P, head);
+    }
+  }
   return true;
 }
 

@@ -2,7 +2,7 @@
 import * as GH from "./github.js";
 import { state, STATUS, me, $, $$, esc, toast, busy, when, pill, download, pdfWindow, guard, save, load } from "./core.js";
 import { Lib, UserError, approvedOf, draftOf, latestOf, addVersion, approveVersion, createPhrase, canApprove, slug,
-  usageCounts, nextRevision, lastIssue, newId, nowIso } from "./model.js";
+  usageCounts, nextRevision, lastIssue, newId, nowIso, nextCode, cleanCode, cleanAbbr, suggestAbbr } from "./model.js";
 import { build, toPlain, formatDate, todayIso } from "./doc.js";
 import { renderPdf } from "./render.js";
 import { wordDiff, lineDiff, sha256 } from "./textutil.js";
@@ -13,6 +13,7 @@ export function navigate(hash) {
   if (location.hash === hash) rerender(); else location.hash = hash;
 }
 const plain = (t) => esc(toPlain(t || ""));
+const codeTag = (ph) => (ph && ph.code ? `<code class="pcode">${esc(ph.code)}</code> ` : "");
 const opt = (v, label, sel) => `<option value="${esc(v)}" ${sel ? "selected" : ""}>${esc(label)}</option>`;
 const fieldsText = (f) => Object.entries(f || {}).map(([k, v]) => `${k} = ${v}`).join("\n");
 function parseFields(text) {
@@ -209,16 +210,16 @@ function exportMatrix() {
   const secs = lib.flat().map(([s]) => s).filter((s) => lib.phrasesOf(s.id).length);
   const rows = [["product", "family", ...secs.map((s) => lib.path(s.id))]];
   for (const p of state.P.products.filter((x) => !x.archived)) {
-    rows.push([p.name, p.family, ...secs.map((s) => (p.picks[s.id] || []).map((id) => lib.ph.get(id)?.label).join("; ") || "(left out)")]);
+    rows.push([p.name, p.family, ...secs.map((s) => (p.picks[s.id] || []).map((id) => lib.name(id)).join("; ") || "(left out)")]);
   }
   csvDownload(rows, "product_section_matrix.csv");
 }
 function exportPhrases() {
   const lib = state.lib, use = usageCounts(state.P);
-  const rows = [["section", "phrase_id", "label", "retired", "default", "approved_version", "approved_text", "draft_version", "draft_text", "used_by"]];
+  const rows = [["section", "code", "phrase_id", "label", "retired", "default", "approved_version", "approved_text", "draft_version", "draft_text", "used_by"]];
   for (const [s] of lib.flat(true)) for (const ph of lib.phrasesOf(s.id)) {
     const a = approvedOf(ph), d = draftOf(ph);
-    rows.push([lib.path(s.id), ph.id, ph.label, ph.retired, ph.defaultInclude, a?.n, a?.text, d?.n, d?.text, use.get(ph.id) || 0]);
+    rows.push([lib.path(s.id), ph.code, ph.id, ph.label, ph.retired, ph.defaultInclude, a?.n, a?.text, d?.n, d?.text, use.get(ph.id) || 0]);
   }
   csvDownload(rows, "phrase_library.csv");
 }
@@ -289,12 +290,12 @@ export function product({ id }) {
         <button type="button" class="linkish" data-none="${sec.id}">none</button><span class="muted"><span id="cnt-${sec.id}">${chosen.size}</span> of ${opts.length} selected</span>
         <a href="#/phrases/new?section=${sec.id}">+ new option</a></div>
         <div class="checks">${opts.map((o) => `<label title="${plain(lib.bestText(o.id))}"><input type="checkbox" name="m-${sec.id}" value="${o.id}" ${chosen.has(o.id) ? "checked" : ""}>
-          <span>${esc(o.label)}${!lib.approved(o.id) ? ' <span class="pill warn">draft</span>' : lib.draft(o.id) ? ' <span class="pill info">edit pending</span>' : ""}${o.retired ? ' <span class="pill muted">retired</span>' : ""}</span></label>`).join("")}</div>`;
+          <span>${codeTag(o)}${esc(o.label)}${!lib.approved(o.id) ? ' <span class="pill warn">draft</span>' : lib.draft(o.id) ? ' <span class="pill info">edit pending</span>' : ""}${o.retired ? ' <span class="pill muted">retired</span>' : ""}</span></label>`).join("")}</div>`;
     } else {
       const c = [...chosen][0];
       ctl = `<div class="row" style="gap:8px;flex-wrap:nowrap"><select name="s-${sec.id}" data-sec="${sec.id}">
         <option value="">— Leave out this section —</option>
-        ${opts.map((o) => `<option value="${o.id}" ${o.id === c ? "selected" : ""}>${esc(o.label + tag(o) + (o.retired ? " (retired)" : "") + " · used by " + (use.get(o.id) || 0))}</option>`).join("")}
+        ${opts.map((o) => `<option value="${o.id}" ${o.id === c ? "selected" : ""}>${esc(lib.name(o.id) + tag(o) + (o.retired ? " (retired)" : "") + " · used by " + (use.get(o.id) || 0))}</option>`).join("")}
         </select><a class="btn small" id="open-${sec.id}" href="#/phrase/${c || ""}" style="${c ? "" : "visibility:hidden"}">Open</a></div>
         <div class="preview text small" id="pv-${sec.id}" style="${c ? "" : "display:none"}">${c ? plain(lib.bestText(c)) : ""}</div>
         <div class="suppressed" id="off-${sec.id}" style="${c ? "display:none" : ""}">Left out of the PDF.</div>`;
@@ -368,7 +369,7 @@ export function product({ id }) {
         }
         if (!log.length) return toast("No changes.", "info");
         guard(async () => {
-          const body = log.map(([op, sid, x]) => `${op === "+" ? "+" : "−"} ${lib.path(sid)}: ${lib.ph.get(x)?.label}`).join("\n");
+          const body = log.map(([op, sid, x]) => `${op === "+" ? "+" : "−"} ${lib.path(sid)}: ${lib.name(x)}`).join("\n");
           await save(`${p.name}: ${log.length} content change(s) [${id}]\n\n${body}`, (L, P) => {
             const pp = P.products.find((x) => x.id === id);
             if (!pp) throw new UserError("This product was deleted.");
@@ -538,7 +539,7 @@ export function phrases(_p, q) {
   const groups = lib.flat(true).map(([sec, depth]) => {
     const items = lib.phrasesOf(sec.id).filter((ph) => {
       const text = lib.bestText(ph.id);
-      if (s && !ph.label.toLowerCase().includes(s) && !text.toLowerCase().includes(s)) return false;
+      if (s && !ph.label.toLowerCase().includes(s) && !text.toLowerCase().includes(s) && !(ph.code || "").toLowerCase().includes(s)) return false;
       if (st === "draft" && !draftOf(ph)) return false;
       if (st === "unused" && use.get(ph.id)) return false;
       if (st === "retired") return ph.retired;
@@ -550,13 +551,13 @@ export function phrases(_p, q) {
   return {
     html: `<div class="row"><h1>Phrase library</h1><div class="spacer"></div><button class="btn" id="csv">Export (CSV)</button><a class="btn primary" href="#/phrases/new">New phrase</a></div>
     <p class="sub">Each phrase is stored once. Editing it creates a new version; once approved, every product using it picks up the change.</p>
-    <form class="filters" id="flt"><input type="search" name="q" value="${esc(q.q || "")}" placeholder="Search label or wording" style="min-width:280px">
+    <form class="filters" id="flt"><input type="search" name="q" value="${esc(q.q || "")}" placeholder="Search code, label or wording" style="min-width:280px">
       <select name="status">${opt("", "Active phrases")}${opt("draft", "With pending draft", st === "draft")}${opt("unused", "Not used by any product", st === "unused")}${opt("retired", "Retired", st === "retired")}</select>
       <button class="btn">Filter</button></form>
-    <div class="tablewrap"><table><tr><th>Phrase</th><th>Wording</th><th>Status</th><th style="text-align:right">Used by</th></tr>
-      ${groups.map((g) => `<tr class="group-h"><td colspan="4" class="d${g.depth}">${esc(g.sec.title)}${g.sec.active ? "" : ' <span class="pill muted">section off</span>'}
+    <div class="tablewrap"><table><tr><th>Code</th><th>Phrase</th><th>Wording</th><th>Status</th><th style="text-align:right">Used by</th></tr>
+      ${groups.map((g) => `<tr class="group-h"><td colspan="5" class="d${g.depth}">${esc(g.sec.title)}${g.sec.active ? "" : ' <span class="pill muted">section off</span>'}
         <a class="small" style="font-weight:400;margin-left:8px" href="#/phrases/new?section=${g.sec.id}">+ add option</a></td></tr>
-        ${g.items.map((ph) => `<tr><td style="width:30%"><a href="#/phrase/${ph.id}">${esc(ph.label)}</a>${ph.defaultInclude ? ' <span class="pill muted" title="Pre-selected for new products">default</span>' : ""}</td>
+        ${g.items.map((ph) => `<tr><td style="white-space:nowrap">${codeTag(ph)}</td><td style="width:26%"><a href="#/phrase/${ph.id}">${esc(ph.label)}</a>${ph.defaultInclude ? ' <span class="pill muted" title="Pre-selected for new products">default</span>' : ""}</td>
           <td><div class="snip">${plain(lib.bestText(ph.id))}</div></td>
           <td style="white-space:nowrap">${ph.retired ? '<span class="pill muted">retired</span>' : !approvedOf(ph) ? '<span class="pill warn">draft only</span>' : '<span class="pill ok">approved</span>'}${draftOf(ph) && approvedOf(ph) ? ' <span class="pill info">edit pending</span>' : ""}</td>
           <td style="text-align:right">${use.get(ph.id) || 0}</td></tr>`).join("")}`).join("")}
@@ -575,6 +576,8 @@ export function phraseNew(_p, q) {
     html: `<h1>New phrase option</h1><p class="sub">Adds another wording choice to a section. Products keep their current choice until you switch them.</p>
     <form class="panel" style="max-width:860px" id="f">
       <label>Section</label><select name="section">${lib.flat(true).map(([sec, d]) => opt(sec.id, "— ".repeat(d) + sec.title, sec.id === q.section)).join("")}</select>
+      <label>Code</label><input type="text" name="code" id="code" style="max-width:240px;font-family:Consolas,monospace" value="${esc(nextCode(state.L, q.section || lib.flat(true)[0][0].id))}">
+      <div class="help">Assigned automatically as section-subsection-number. You can change it.</div>
       <label>Short label</label><input type="text" name="label" required placeholder="e.g. Not in compliance"><div class="help">Shown in the pickers. Keep it short and specific.</div>
       <label>Wording</label><textarea name="text" class="mono" rows="10" required></textarea>${markupHelp}
       <label>Reason / source</label><input type="text" name="reason" placeholder="e.g. New wording agreed with Legal, ticket 123">
@@ -582,14 +585,22 @@ export function phraseNew(_p, q) {
       ${selfApprove ? '<label class="inline"><input type="checkbox" name="approve" value="1"> Approve immediately</label>' : '<div class="help">This phrase will need approval by an approver before it can be issued.</div>'}
       <p><button class="btn primary">Create</button> <a class="btn" href="#/phrases">Cancel</a></p></form>`,
     bind(root) {
+      let auto = $("#code", root).value;
+      $("select[name=section]", root).onchange = (e) => {
+        if ($("#code", root).value === auto) $("#code", root).value = auto = nextCode(state.L, e.target.value);
+      };
       $("#f", root).onsubmit = (e) => {
         e.preventDefault();
         const v = form(e.target);
+        const wanted = cleanCode(v.code), isAuto = !wanted || wanted === auto;
         guard(async () => {
           const approve = v.approve === "1" && selfApprove;
           const id = await save(`New phrase: ${lib.path(v.section)} › ${v.label.trim()}${approve ? " (approved)" : " (draft)"}`, (L) => {
             if (!L.sections.some((x) => x.id === v.section)) throw new UserError("That section no longer exists.");
-            return createPhrase(L, v.section, v.label.trim(), v.text.replace(/\r\n/g, "\n").trim(), me(), { reason: v.reason.trim() || "Created", approve, defaultInclude: v.def === "1" }).id;
+            if (!isAuto && L.phrases.some((x) => x.code === wanted)) throw new UserError(`Code ${wanted} is already used.`);
+            const ph = createPhrase(L, v.section, v.label.trim(), v.text.replace(/\r\n/g, "\n").trim(), me(), { reason: v.reason.trim() || "Created", approve, defaultInclude: v.def === "1" });
+            if (!isAuto) ph.code = wanted;
+            return ph.id;
           });
           toast(approve ? "Phrase created and approved." : "Phrase created as a draft. It needs approval before it can be issued.");
           navigate(`#/phrase/${id}`);
@@ -614,7 +625,7 @@ export function phrase({ id }) {
   const versions = [...ph.versions].reverse();
   const statusPill = (v) => `<span class="pill ${{ approved: "ok", draft: "info", rejected: "bad" }[v.status] || "muted"}">${v.status === "superseded" && v.approvedAt ? "previously approved" : v.status}</span>`;
   return {
-    html: `<div class="row"><div><div class="small muted">${esc(lib.path(sec.id))}</div><h1>${esc(ph.label)}</h1>
+    html: `<div class="row"><div><div class="small muted">${esc(lib.path(sec.id))}</div><h1>${ph.code ? `<code class="pcode big">${esc(ph.code)}</code> ` : ""}${esc(ph.label)}</h1>
       <div class="row small" style="gap:6px">${ph.retired ? '<span class="pill muted">retired</span>' : ""}
       ${ap ? `<span class="pill ok">approved v${ap.n}</span>` : '<span class="pill warn">no approved version</span>'}${dr ? ` <span class="pill info">draft v${dr.n} pending</span>` : ""}
       <span class="muted">used by ${users.length} product(s)</span></div></div><div class="spacer"></div>
@@ -629,6 +640,7 @@ export function phrase({ id }) {
         ${canDr ? "" : `<span class="small muted">${esc(whyNot)}</span>`}</div>
         ${users.length ? `<p class="small muted">Approving updates all ${users.length} product(s) using it; they then appear on Re-issue.</p>` : ""}</div>` : ""}
       <form class="panel" id="edit"><h3 style="margin-top:0">Edit</h3>
+        <label>Code</label><input type="text" name="code" value="${esc(ph.code || "")}" style="max-width:240px;font-family:Consolas,monospace">
         <label>Label</label><input type="text" name="label" value="${esc(ph.label)}">
         <label>Wording</label><textarea name="text" class="mono" rows="12">${esc((dr || ap || latest).text)}</textarea>${markupHelp}
         <label>Reason for change</label><input type="text" name="reason" placeholder="e.g. Annual PFAS review">
@@ -639,7 +651,7 @@ export function phrase({ id }) {
     </div><div>
       <form class="panel" id="switch"><h3 style="margin-top:0">Products using this phrase (${users.length})</h3>
         ${users.length ? `<div class="checks" style="grid-template-columns:1fr;max-height:300px">${users.map((p) => `<label><input type="checkbox" name="u" value="${p.id}"> <a href="#/product/${p.id}">${esc(p.name)}</a></label>`).join("")}</div>
-        ${siblings.length ? `<div class="row" style="margin-top:10px;flex-wrap:nowrap"><select name="target">${siblings.map((x) => opt(x.id, x.label)).join("")}</select><button class="btn" style="white-space:nowrap">Switch ticked to this</button></div>
+        ${siblings.length ? `<div class="row" style="margin-top:10px;flex-wrap:nowrap"><select name="target">${siblings.map((x) => opt(x.id, lib.name(x.id))).join("")}</select><button class="btn" style="white-space:nowrap">Switch ticked to this</button></div>
           <div class="help">Use this when only some products should change: switch them to another option instead of editing this phrase for everyone.</div>` : ""}`
         : '<p class="muted small">No products use this phrase.</p>'}</form>
       <form class="panel" id="usage"><details><summary>Add this phrase to (or remove it from) products…</summary>
@@ -647,7 +659,7 @@ export function phrase({ id }) {
         <div class="row small" style="gap:10px;margin-bottom:4px"><button type="button" class="linkish" id="ua">tick all</button><button type="button" class="linkish" id="un">untick all</button></div>
         <div class="checks" style="grid-template-columns:1fr;max-height:380px">${prods.map((p) => {
           const cur = !sec.multi && !userIds.has(p.id) && (p.picks[sec.id] || [])[0];
-          return `<label><input class="u" type="checkbox" value="${p.id}" ${userIds.has(p.id) ? "checked" : ""}> ${esc(p.name)}${cur ? ` <span class="muted small">(now: ${esc(lib.ph.get(cur)?.label || "")})</span>` : ""}</label>`;
+          return `<label><input class="u" type="checkbox" value="${p.id}" ${userIds.has(p.id) ? "checked" : ""}> ${esc(p.name)}${cur ? ` <span class="muted small">(now: ${esc(lib.name(cur))})</span>` : ""}</label>`;
         }).join("")}</div><p><button class="btn">Save product assignments</button></p></details></form>
       <div class="panel"><h3 style="margin-top:0">Version history</h3><table>
         ${versions.map((v, i) => `<tr><td style="width:44px"><b>v${v.n}</b></td><td>${statusPill(v)}
@@ -658,7 +670,7 @@ export function phrase({ id }) {
       </table></div>
     </div></div>`,
     bind(root) {
-      const pathLabel = `${lib.path(sec.id)} › ${ph.label}`;
+      const pathLabel = `${ph.code ? ph.code + " " : ""}(${lib.path(sec.id)} › ${ph.label})`;
       $("#retire", root).onclick = () => guard(async () => {
         await save(`${ph.retired ? "Restore" : "Retire"} phrase ${pathLabel}`, (L) => { const x = L.phrases.find((y) => y.id === id); x.retired = !x.retired; });
         toast(ph.retired ? "Phrase restored." : "Phrase retired: hidden from pickers; products that still use it keep it until changed.");
@@ -690,14 +702,16 @@ export function phrase({ id }) {
         const text = v.text.replace(/\r\n/g, "\n").trim();
         const base = (dr || ap || latest).text;
         const label = v.label.trim() || ph.label, def = v.def === "1";
+        const code = cleanCode(v.code) || ph.code;
         const textChanged = text && text !== base;
-        if (!textChanged && label === ph.label && def === ph.defaultInclude) return toast("No changes.", "info");
+        if (!textChanged && label === ph.label && def === ph.defaultInclude && code === ph.code) return toast("No changes.", "info");
         guard(async () => {
           const approve = v.approve === "1" && selfApprove;
           const r = await save(`Edit phrase ${pathLabel}${textChanged ? (approve ? " (new version, approved)" : " (new draft)") : ""}${v.reason ? ": " + v.reason.trim() : ""}`, (L) => {
             const x = L.phrases.find((y) => y.id === id);
             if (latestOf(x).n !== latest.n) throw new UserError(`Someone else changed this phrase while you were editing (now v${latestOf(x).n} by ${latestOf(x).by}). Copy your text, reload, and re-apply.`);
-            x.label = label; x.defaultInclude = def;
+            if (code !== x.code && L.phrases.some((y) => y.code === code && y.id !== id)) throw new UserError(`Code ${code} is already used by another phrase.`);
+            x.label = label; x.defaultInclude = def; x.code = code;
             return textChanged ? addVersion(x, text, me(), v.reason.trim(), approve).n : null;
           });
           toast(r ? (approve ? `Version ${r} approved. Products using it now show as changed since last issue.` : `Version ${r} saved as a draft. It takes effect once approved.`) : "Saved.");
@@ -710,7 +724,7 @@ export function phrase({ id }) {
         const target = $("select[name=target]", root)?.value;
         if (!ids.length || !target) return toast("Tick products and pick the option to switch to.", "bad");
         guard(async () => {
-          const tl = lib.ph.get(target).label;
+          const tl = lib.name(target);
           const n = await save(`Switch ${ids.length} product(s) in ${lib.path(sec.id)}: ${ph.label} → ${tl}\n\n${ids.map((x) => `- ${getProduct(x).name} [${x}]`).join("\n")}`, (L, P) => {
             let n = 0;
             for (const pid of ids) {
@@ -775,7 +789,7 @@ export function approvals() {
     html: `<h1>Approvals</h1><p class="sub">Draft wording waiting for review. Only approved versions can go into an issued PDF.</p>
     ${rows.length ? `<div class="tablewrap"><table><tr><th style="width:28px"><input type="checkbox" id="all"></th><th style="width:28%">Phrase</th><th>Change</th><th style="text-align:right">Used by</th></tr>
       ${rows.map((r) => `<tr><td><input class="pick" type="checkbox" value="${r.ph.id}:${r.v.n}" ${r.can[0] ? "" : "disabled"}></td>
-        <td><div class="small muted">${esc(r.path)}</div><a href="#/phrase/${r.ph.id}"><b>${esc(r.ph.label)}</b></a>
+        <td><div class="small muted">${esc(r.path)}</div>${codeTag(r.ph)}<a href="#/phrase/${r.ph.id}"><b>${esc(r.ph.label)}</b></a>
           <div class="small muted">v${r.v.n} by ${esc(r.v.by)} · ${esc(when(r.v.at))}</div>${r.v.reason ? `<div class="small">${esc(r.v.reason)}</div>` : ""}
           ${r.can[0] ? "" : `<div class="small" style="color:var(--bad)">${esc(r.can[1])}</div>`}</td>
         <td>${r.a ? `<div class="diff">${wordDiff(r.a.text, r.v.text)}</div>` : `<span class="pill warn">new phrase</span><div class="text" style="margin-top:4px">${esc(r.v.text)}</div>`}</td>
@@ -789,7 +803,7 @@ export function approvals() {
         const sel = $$(".pick:checked", root).map((c) => c.value.split(":"));
         if (!sel.length) return toast("Tick at least one draft.", "bad");
         guard(async () => {
-          const r = await save(`${approve ? "Approve" : "Reject"} ${sel.length} draft(s)\n\n${sel.map(([id, n]) => `- ${lib.path(lib.ph.get(id).section)} › ${lib.ph.get(id).label} v${n}`).join("\n")}`, (L) => {
+          const r = await save(`${approve ? "Approve" : "Reject"} ${sel.length} draft(s)\n\n${sel.map(([id, n]) => `- ${lib.name(id)} v${n} (${lib.path(lib.ph.get(id).section)})`).join("\n")}`, (L) => {
             let ok = 0, skipped = 0;
             for (const [id, n] of sel) {
               const x = L.phrases.find((y) => y.id === id);
@@ -816,14 +830,16 @@ export function approvals() {
 // ---------------------------------------------------------------- template
 export function template() {
   const lib = state.lib;
+  const codePrefixOf = (sid) => { const parts = []; let x = lib.sec.get(sid); while (x) { parts.unshift(x.abbr || "?"); x = lib.sec.get(x.parent); } return parts.join("-") + "-NN"; };
   const counts = new Map();
   for (const p of state.L.phrases) if (!p.retired) counts.set(p.section, (counts.get(p.section) || 0) + 1);
   return {
     html: `<div class="row"><h1>Template</h1><div class="spacer"></div><a class="btn primary" href="#/section/new">New section</a></div>
     <p class="sub">The sections every PRO can contain, in document order. A product only shows a section when it has a phrase picked for it.</p>
-    <div class="tablewrap"><table><tr><th>Section</th><th>Heading</th><th>Picks</th><th>Options</th><th>Rules</th><th style="width:200px"></th></tr>
+    <div class="tablewrap"><table><tr><th>Section</th><th>Codes</th><th>Heading</th><th>Picks</th><th>Options</th><th>Rules</th><th style="width:200px"></th></tr>
       ${lib.flat(true).map(([s, d]) => `<tr style="${s.active ? "" : "opacity:.55"}"><td class="d${d}"><a href="#/section/${s.id}"><b>${esc(s.title)}</b></a>${s.active ? "" : ' <span class="pill muted">off</span>'}
           ${s.guidance ? `<div class="small muted">${esc(s.guidance)}</div>` : ""}</td>
+        <td class="small"><code class="pcode">${esc(lib.isLeaf(s.id) || counts.get(s.id) ? codePrefixOf(s.id) : codePrefixOf(s.id).replace(/-NN$/, "-\u2026"))}</code></td>
         <td class="small">${{ heading: "Heading", inline: "Inline label", none: "None" }[s.heading]}</td>
         <td class="small">${s.multi ? `Several (${s.bullets ? "bullets" : "paragraphs"})` : "One"}</td>
         <td class="small">${counts.get(s.id) || 0} · <a href="#/phrases/new?section=${s.id}">add</a></td>
@@ -863,6 +879,8 @@ export function sectionEdit({ id }, q) {
   return {
     html: `<h1>${sec ? esc(sec.title) : "New section"}</h1><form class="panel" style="max-width:760px" id="f">
       <label>Title</label><input type="text" name="title" value="${esc(sec?.title || "")}" required>
+      <label>Abbreviation (for phrase codes)</label><input type="text" name="abbr" id="abbr" value="${esc(sec?.abbr || "")}" placeholder="e.g. PFAS" style="max-width:200px;font-family:Consolas,monospace">
+      <div class="help">Phrase codes are built as section-subsection-number, e.g. <code>INV-KR-01</code>. Changing this only affects phrases created afterwards; existing codes stay the same so references don’t break.</div>
       <label>Inside</label><select name="parent"><option value="">— top level —</option>${all.filter(([s]) => !sec || s.id !== sec.id).map(([s, d]) => opt(s.id, "— ".repeat(d) + s.title, s.id === parent)).join("")}</select>
       ${sec ? "" : `<label>Place after</label><select name="after"><option value="">— at the end —</option>${all.map(([s, d]) => opt(s.id, "— ".repeat(d) + s.title)).join("")}</select><div class="help">Only applies among sections inside the same parent.</div>`}
       <label>Heading style</label><select name="heading">${[["heading", "Heading line"], ["inline", "Inline label (“LABEL: text”)"], ["none", "No heading"]].map(([k, l]) => opt(k, l, (sec?.heading || "heading") === k)).join("")}</select>
@@ -874,14 +892,17 @@ export function sectionEdit({ id }, q) {
       <div class="help">For the PDF importer: one regular expression per line marking where this section starts in an old PDF, when its heading differs from the title or it has no heading.</div>
       <p><button class="btn primary">Save</button> <a class="btn" href="#/template">Cancel</a></p></form>`,
     bind(root) {
+      if (!sec) $("input[name=title]", root).oninput = (e) => { const a = $("#abbr", root); if (!a.dataset.touched) a.value = suggestAbbr(e.target.value.trim()); };
+      $("#abbr", root).oninput = (e) => (e.target.dataset.touched = 1);
       $("#f", root).onsubmit = (e) => {
         e.preventDefault();
         const v = form(e.target);
-        const vals = { title: v.title.trim(), parent: v.parent || null, heading: v.heading, multi: v.multi === "1", bullets: v.bullets === "1",
+        const vals = { title: v.title.trim(), abbr: cleanAbbr(v.abbr) || suggestAbbr(v.title.trim()), parent: v.parent || null, heading: v.heading, multi: v.multi === "1", bullets: v.bullets === "1",
           required: v.required === "1", guidance: v.guidance.trim(), aliases: v.aliases.split(/\r?\n/).map((x) => x.trim()).filter(Boolean) };
         for (const a of vals.aliases) { try { new RegExp(a); } catch { return toast(`Not a valid pattern: ${a}`, "bad"); } }
         guard(async () => {
           await save(`${sec ? "Edit" : "Add"} section ${vals.title}`, (L) => {
+            if (L.sections.some((x) => x.id !== sec?.id && (x.parent || null) === vals.parent && x.abbr === vals.abbr)) throw new UserError(`Another section at this level already uses the abbreviation ${vals.abbr}.`);
             if (sec) {
               const s = L.sections.find((x) => x.id === sec.id);
               if (vals.parent === s.id) vals.parent = s.parent;
@@ -947,6 +968,7 @@ function importResult(reports) {
   const ok = reports.filter((r) => !r.error);
   const nNew = ok.reduce((a, r) => a + r.newPhrases, 0);
   const pct = (x) => (x * 100).toFixed(1) + "%";
+  const nm = (id, fallback) => esc(state.lib.name(id) || fallback || "");
   return {
     html: `<h1>Import results</h1><p class="sub">${ok.length} of ${reports.length} file(s) imported. ${nNew} new draft phrase(s) created.${nNew ? ' <a href="#/approvals">Review them →</a>' : ""}</p>
     ${reports.map((r) => r.error ? `<div class="panel"><b>${esc(r.file)}</b> <span class="pill bad">not imported</span><p class="small">${esc(r.error)}${r.productId ? ` <a href="#/product/${r.productId}">Open product</a>` : ""}</p></div>` : (() => {
@@ -956,10 +978,10 @@ function importResult(reports) {
         <span class="small"><span class="pill ok">${c("matched")} matched</span>${c("near") ? ` <span class="pill info">${c("near")} near match</span>` : ""} <span class="pill warn">${c("new")} new wording</span> <span class="pill muted">${c("missing") + c("empty")} left out</span></span></div>
         <details style="margin-top:8px" ${c("new") || c("near") ? "open" : ""}><summary>Section details</summary><table style="margin-top:6px">
         ${r.entries.map((e) => `<tr><td class="small" style="width:38%">${esc(e.path)}</td><td class="small">${
-          e.outcome === "matched" ? `<span class="pill ok">matched</span> <a href="#/phrase/${e.phraseId}">${esc(e.label)}</a>${e.draft ? ' <span class="pill warn">draft</span>' : ""}`
-          : e.outcome === "near" ? `<span class="pill info">near match – linked</span> <a href="#/phrase/${e.phraseId}">${esc(e.label)}</a> <span class="muted">${pct(e.score)}</span><div class="small muted" style="margin-top:4px">Library wording vs PDF (library wording will be used):</div><div class="diff small">${e.diff}</div>`
-          : e.outcome === "new" ? `<span class="pill warn">new draft</span> <a href="#/phrase/${e.phraseId}">${esc(e.label)}</a>${e.closest ? ` <span class="muted">closest: <a href="#/phrase/${e.closestId}">${esc(e.closest)}</a> (${pct(e.score)})</span>` : ""}${e.diff ? `<div class="small muted" style="margin-top:4px">Closest library wording vs PDF:</div><div class="diff small">${e.diff}</div>` : ""}`
-          : e.outcome === "list" ? `<span class="pill ok">${e.matched} matched</span>${e.created.length ? ` <span class="pill warn">${e.created.length} new</span>:` : ""}${e.created.map((x) => `<div style="margin-top:4px"><a href="#/phrase/${x.phraseId}">${esc(x.label)}</a>${x.diff ? `<div class="diff small">${x.diff}</div>` : ""}</div>`).join("")}${(e.near || []).map((x) => `<div style="margin-top:4px"><span class="pill info">near</span> <a href="#/phrase/${x.phraseId}">${esc(x.label)}</a><div class="diff small">${x.diff}</div></div>`).join("")}`
+          e.outcome === "matched" ? `<span class="pill ok">matched</span> <a href="#/phrase/${e.phraseId}">${nm(e.phraseId, e.label)}</a>${e.draft ? ' <span class="pill warn">draft</span>' : ""}`
+          : e.outcome === "near" ? `<span class="pill info">near match – linked</span> <a href="#/phrase/${e.phraseId}">${nm(e.phraseId, e.label)}</a> <span class="muted">${pct(e.score)}</span><div class="small muted" style="margin-top:4px">Library wording vs PDF (library wording will be used):</div><div class="diff small">${e.diff}</div>`
+          : e.outcome === "new" ? `<span class="pill warn">new draft</span> <a href="#/phrase/${e.phraseId}">${nm(e.phraseId, e.label)}</a>${e.closest ? ` <span class="muted">closest: <a href="#/phrase/${e.closestId}">${nm(e.closestId, e.closest)}</a> (${pct(e.score)})</span>` : ""}${e.diff ? `<div class="small muted" style="margin-top:4px">Closest library wording vs PDF:</div><div class="diff small">${e.diff}</div>` : ""}`
+          : e.outcome === "list" ? `<span class="pill ok">${e.matched} matched</span>${e.created.length ? ` <span class="pill warn">${e.created.length} new</span>:` : ""}${e.created.map((x) => `<div style="margin-top:4px"><a href="#/phrase/${x.phraseId}">${nm(x.phraseId, x.label)}</a>${x.diff ? `<div class="diff small">${x.diff}</div>` : ""}</div>`).join("")}${(e.near || []).map((x) => `<div style="margin-top:4px"><span class="pill info">near</span> <a href="#/phrase/${x.phraseId}">${nm(x.phraseId, x.label)}</a><div class="diff small">${x.diff}</div></div>`).join("")}`
           : '<span class="pill muted">not in PDF – left out</span>'}</td></tr>`).join("")}</table>
         ${r.unrecognised.length ? `<p class="small"><b>Text before the first recognised section</b> (not imported):</p><div class="text small">${esc(r.unrecognised.join("\n"))}</div>` : ""}</details></div>`;
     })()).join("")}

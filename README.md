@@ -9,6 +9,7 @@ A web app for building Product Regulatory Overviews (PROs) from one template and
 
 - **Template:** every section and subsection, in order.
 - **Phrase library:** several wording options per section. Each phrase is stored once and versioned, with an approval step.
+- **Phrase codes:** every phrase has a visible code built as section-subsection-number, e.g. `INV-KR-01` (Chemical Inventories, Korea, option 1) or `PFAS-01`. Codes appear in the library, the product pickers, approvals and exports, and you can search by them. New phrases get the next free number automatically, and numbers are never reused. Section abbreviations are set under **Template**. Changing one only affects phrases created afterwards, so existing codes never change.
 - **Products:** pick one option per section, or several for lists. A section with nothing picked is left out of the PDF.
 - **Central updates:** change a phrase once and approve it. Every product using it is flagged, and you re-issue them all in one go.
 - **Version history:** every save is a git commit in the data repo, signed by the GitHub user who made it. Issued PDFs are stored with the exact phrase versions used, and any two revisions can be compared.

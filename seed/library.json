@@ -13,6 +13,7 @@
    "id": "s1",
    "parent": null,
    "title": "Chemical Inventories",
+   "abbr": "INV",
    "order": 10,
    "heading": "heading",
    "multi": false,
@@ -26,6 +27,7 @@
    "id": "s2",
    "parent": "s1",
    "title": "AUSTRALIA",
+   "abbr": "AU",
    "order": 10,
    "heading": "inline",
    "multi": false,
@@ -39,6 +41,7 @@
    "id": "s3",
    "parent": "s1",
    "title": "CANADA",
+   "abbr": "CA",
    "order": 20,
    "heading": "inline",
    "multi": false,
@@ -52,6 +55,7 @@
    "id": "s4",
    "parent": "s1",
    "title": "PEOPLE'S REPUBLIC OF CHINA",
+   "abbr": "CN",
    "order": 30,
    "heading": "inline",
    "multi": false,
@@ -65,6 +69,7 @@
    "id": "s5",
    "parent": "s1",
    "title": "EUROPEAN UNION",
+   "abbr": "EU",
    "order": 40,
    "heading": "inline",
    "multi": false,
@@ -78,6 +83,7 @@
    "id": "s6",
    "parent": "s1",
    "title": "SWITZERLAND",
+   "abbr": "CH",
    "order": 50,
    "heading": "inline",
    "multi": false,
@@ -91,6 +97,7 @@
    "id": "s7",
    "parent": "s1",
    "title": "JAPAN",
+   "abbr": "JP",
    "order": 60,
    "heading": "inline",
    "multi": false,
@@ -104,6 +111,7 @@
    "id": "s8",
    "parent": "s1",
    "title": "KOREA",
+   "abbr": "KR",
    "order": 70,
    "heading": "inline",
    "multi": false,
@@ -117,6 +125,7 @@
    "id": "s9",
    "parent": "s1",
    "title": "NEW ZEALAND",
+   "abbr": "NZ",
    "order": 80,
    "heading": "inline",
    "multi": false,
@@ -130,6 +139,7 @@
    "id": "s10",
    "parent": "s1",
    "title": "PHILIPPINES",
+   "abbr": "PH",
    "order": 90,
    "heading": "inline",
    "multi": false,
@@ -143,6 +153,7 @@
    "id": "s11",
    "parent": "s1",
    "title": "TAIWAN",
+   "abbr": "TW",
    "order": 100,
    "heading": "inline",
    "multi": false,
@@ -156,6 +167,7 @@
    "id": "s12",
    "parent": "s1",
    "title": "TURKEY",
+   "abbr": "TR",
    "order": 110,
    "heading": "inline",
    "multi": false,
@@ -169,6 +181,7 @@
    "id": "s13",
    "parent": "s1",
    "title": "UNITED KINGDOM",
+   "abbr": "UK",
    "order": 120,
    "heading": "inline",
    "multi": false,
@@ -182,6 +195,7 @@
    "id": "s14",
    "parent": "s1",
    "title": "UNITED STATES",
+   "abbr": "US",
    "order": 130,
    "heading": "inline",
    "multi": false,
@@ -195,6 +209,7 @@
    "id": "s15",
    "parent": null,
    "title": "Regulation 1223/2009 of 2009-11-30 on Cosmetic Products",
+   "abbr": "COS",
    "order": 20,
    "heading": "heading",
    "multi": false,
@@ -208,6 +223,7 @@
    "id": "s16",
    "parent": null,
    "title": "EU Classification and Labeling/ CMR",
+   "abbr": "CMR",
    "order": 30,
    "heading": "heading",
    "multi": false,
@@ -221,6 +237,7 @@
    "id": "s17",
    "parent": null,
    "title": "Plant/ Vegetal Materials",
+   "abbr": "PLANT",
    "order": 40,
    "heading": "heading",
    "multi": false,
@@ -234,6 +251,7 @@
    "id": "s18",
    "parent": null,
    "title": "California’s Safe Drinking Water and Toxic Enforcement Act of 1986 (Proposition 65)",
+   "abbr": "P65",
    "order": 50,
    "heading": "heading",
    "multi": false,
@@ -247,6 +265,7 @@
    "id": "s19",
    "parent": null,
    "title": "Consumer Product Safety Improvement Act of 2008 (H.R. 4040)",
+   "abbr": "CPSIA",
    "order": 60,
    "heading": "heading",
    "multi": false,
@@ -260,6 +279,7 @@
    "id": "s20",
    "parent": null,
    "title": "Heavy metals, RoHS, WEEE, Waste packaging, CONEG",
+   "abbr": "HM",
    "order": 70,
    "heading": "heading",
    "multi": false,
@@ -273,6 +293,7 @@
    "id": "s21",
    "parent": null,
    "title": "European Chemicals Agency (ECHA) Substances of Concern",
+   "abbr": "ECHA",
    "order": 80,
    "heading": "heading",
    "multi": false,
@@ -286,6 +307,7 @@
    "id": "s22",
    "parent": null,
    "title": "UK REACH (HSE) Substances of Concern",
+   "abbr": "UKR",
    "order": 90,
    "heading": "heading",
    "multi": false,
@@ -299,6 +321,7 @@
    "id": "s23",
    "parent": null,
    "title": "Canadian Environmental Protection Act (CEPA) “Challenge” Substances",
+   "abbr": "CEPA",
    "order": 100,
    "heading": "heading",
    "multi": false,
@@ -312,6 +335,7 @@
    "id": "s24",
    "parent": null,
    "title": "Toys",
+   "abbr": "TOY",
    "order": 110,
    "heading": "heading",
    "multi": false,
@@ -325,6 +349,7 @@
    "id": "s25",
    "parent": null,
    "title": "Phthalates",
+   "abbr": "PHT",
    "order": 120,
    "heading": "heading",
    "multi": false,
@@ -338,6 +363,7 @@
    "id": "s26",
    "parent": null,
    "title": "PFAS",
+   "abbr": "PFAS",
    "order": 130,
    "heading": "heading",
    "multi": false,
@@ -351,6 +377,7 @@
    "id": "s27",
    "parent": null,
    "title": "Regulatory or Industry Lists",
+   "abbr": "LIST",
    "order": 140,
    "heading": "heading",
    "multi": false,
@@ -364,6 +391,7 @@
    "id": "s28",
    "parent": null,
    "title": "Substances and Chemicals",
+   "abbr": "SUB",
    "order": 150,
    "heading": "heading",
    "multi": false,
@@ -377,6 +405,7 @@
    "id": "s29",
    "parent": "s28",
    "title": "Introduction",
+   "abbr": "INTRO",
    "order": 10,
    "heading": "none",
    "multi": false,
@@ -390,6 +419,7 @@
    "id": "s30",
    "parent": "s28",
    "title": "Substance list",
+   "abbr": "LIST",
    "order": 20,
    "heading": "none",
    "multi": true,
@@ -403,6 +433,7 @@
    "id": "s31",
    "parent": "s28",
    "title": "Closing note",
+   "abbr": "CLOSE",
    "order": 30,
    "heading": "none",
    "multi": false,
@@ -416,6 +447,7 @@
    "id": "s32",
    "parent": null,
    "title": "PRO Appendix",
+   "abbr": "APX",
    "order": 160,
    "heading": "none",
    "multi": false,
@@ -431,6 +463,7 @@
    "id": "s33",
    "parent": null,
    "title": "Customer responsibility and disclaimer",
+   "abbr": "DISC",
    "order": 170,
    "heading": "none",
    "multi": false,
@@ -447,6 +480,7 @@
    "id": "s34",
    "parent": null,
    "title": "Addresses",
+   "abbr": "ADDR",
    "order": 180,
    "heading": "none",
    "multi": true,
@@ -462,6 +496,7 @@
  "phrases": [
   {
    "id": "p1",
+   "code": "INV-AU-01",
    "section": "s2",
    "label": "On or in compliance",
    "order": 10,
@@ -483,6 +518,7 @@
   },
   {
    "id": "p2",
+   "code": "INV-AU-02",
    "section": "s2",
    "label": "Not in compliance",
    "order": 20,
@@ -504,6 +540,7 @@
   },
   {
    "id": "p3",
+   "code": "INV-CA-01",
    "section": "s3",
    "label": "On or in compliance",
    "order": 10,
@@ -525,6 +562,7 @@
   },
   {
    "id": "p4",
+   "code": "INV-CA-02",
    "section": "s3",
    "label": "Not in compliance",
    "order": 20,
@@ -546,6 +584,7 @@
   },
   {
    "id": "p5",
+   "code": "INV-CN-01",
    "section": "s4",
    "label": "On or in compliance",
    "order": 10,
@@ -567,6 +606,7 @@
   },
   {
    "id": "p6",
+   "code": "INV-CN-02",
    "section": "s4",
    "label": "Not in compliance",
    "order": 20,
@@ -588,6 +628,7 @@
   },
   {
    "id": "p7",
+   "code": "INV-EU-01",
    "section": "s5",
    "label": "REACH full compliance",
    "order": 10,
@@ -609,6 +650,7 @@
   },
   {
    "id": "p8",
+   "code": "INV-CH-01",
    "section": "s6",
    "label": "On or in compliance",
    "order": 10,
@@ -630,6 +672,7 @@
   },
   {
    "id": "p9",
+   "code": "INV-JP-01",
    "section": "s7",
    "label": "On or in compliance",
    "order": 10,
@@ -651,6 +694,7 @@
   },
   {
    "id": "p10",
+   "code": "INV-JP-02",
    "section": "s7",
    "label": "Not in compliance",
    "order": 20,
@@ -672,6 +716,7 @@
   },
   {
    "id": "p11",
+   "code": "INV-KR-01",
    "section": "s8",
    "label": "Not in compliance",
    "order": 10,
@@ -693,6 +738,7 @@
   },
   {
    "id": "p12",
+   "code": "INV-KR-02",
    "section": "s8",
    "label": "On or in compliance",
    "order": 20,
@@ -714,6 +760,7 @@
   },
   {
    "id": "p13",
+   "code": "INV-NZ-01",
    "section": "s9",
    "label": "On or in compliance",
    "order": 10,
@@ -735,6 +782,7 @@
   },
   {
    "id": "p14",
+   "code": "INV-NZ-02",
    "section": "s9",
    "label": "Not in compliance",
    "order": 20,
@@ -756,6 +804,7 @@
   },
   {
    "id": "p15",
+   "code": "INV-PH-01",
    "section": "s10",
    "label": "On or in compliance",
    "order": 10,
@@ -777,6 +826,7 @@
   },
   {
    "id": "p16",
+   "code": "INV-PH-02",
    "section": "s10",
    "label": "Not in compliance",
    "order": 20,
@@ -798,6 +848,7 @@
   },
   {
    "id": "p17",
+   "code": "INV-TW-01",
    "section": "s11",
    "label": "On or in compliance",
    "order": 10,
@@ -819,6 +870,7 @@
   },
   {
    "id": "p18",
+   "code": "INV-TR-01",
    "section": "s12",
    "label": "KKDIK pre-registered",
    "order": 10,
@@ -840,6 +892,7 @@
   },
   {
    "id": "p19",
+   "code": "INV-UK-01",
    "section": "s13",
    "label": "UK REACH registered",
    "order": 10,
@@ -861,6 +914,7 @@
   },
   {
    "id": "p20",
+   "code": "INV-US-01",
    "section": "s14",
    "label": "On or in compliance",
    "order": 10,
@@ -882,6 +936,7 @@
   },
   {
    "id": "p21",
+   "code": "INV-US-02",
    "section": "s14",
    "label": "Not in compliance",
    "order": 20,
@@ -903,6 +958,7 @@
   },
   {
    "id": "p22",
+   "code": "COS-01",
    "section": "s15",
    "label": "Raw material, not finished cosmetic",
    "order": 10,
@@ -924,6 +980,7 @@
   },
   {
    "id": "p23",
+   "code": "CMR-01",
    "section": "s16",
    "label": "Not dangerous, no CMR",
    "order": 10,
@@ -945,6 +1002,7 @@
   },
   {
    "id": "p24",
+   "code": "PLANT-01",
    "section": "s17",
    "label": "Palm oil derived, not RSPO certified",
    "order": 10,
@@ -966,6 +1024,7 @@
   },
   {
    "id": "p25",
+   "code": "PLANT-02",
    "section": "s17",
    "label": "Palm oil derived, RSPO certified",
    "order": 20,
@@ -987,6 +1046,7 @@
   },
   {
    "id": "p26",
+   "code": "P65-01",
    "section": "s18",
    "label": "No listed substances",
    "order": 10,
@@ -1008,6 +1068,7 @@
   },
   {
    "id": "p27",
+   "code": "CPSIA-01",
    "section": "s19",
    "label": "No lead or phthalates",
    "order": 10,
@@ -1029,6 +1090,7 @@
   },
   {
    "id": "p28",
+   "code": "HM-01",
    "section": "s20",
    "label": "Standard statement incl. PPWR",
    "order": 10,
@@ -1050,6 +1112,7 @@
   },
   {
    "id": "p29",
+   "code": "ECHA-01",
    "section": "s21",
    "label": "No SVHC; Annex XVII entry 78 applies",
    "order": 10,
@@ -1071,6 +1134,7 @@
   },
   {
    "id": "p30",
+   "code": "ECHA-02",
    "section": "s21",
    "label": "No SVHC; no Annex XVII conditions",
    "order": 20,
@@ -1092,6 +1156,7 @@
   },
   {
    "id": "p31",
+   "code": "UKR-01",
    "section": "s22",
    "label": "No UK SVHC",
    "order": 10,
@@ -1113,6 +1178,7 @@
   },
   {
    "id": "p32",
+   "code": "CEPA-01",
    "section": "s23",
    "label": "Not intentionally contained",
    "order": 10,
@@ -1134,6 +1200,7 @@
   },
   {
    "id": "p33",
+   "code": "TOY-01",
    "section": "s24",
    "label": "Complies with ASTM F963 / EN 71",
    "order": 10,
@@ -1155,6 +1222,7 @@
   },
   {
    "id": "p34",
+   "code": "TOY-02",
    "section": "s24",
    "label": "Not evaluated for toys",
    "order": 20,
@@ -1176,6 +1244,7 @@
   },
   {
    "id": "p35",
+   "code": "PHT-01",
    "section": "s25",
    "label": "Not added; catalyst trace possible ({phthalate_ppm} ppm)",
    "order": 10,
@@ -1197,6 +1266,7 @@
   },
   {
    "id": "p36",
+   "code": "PHT-02",
    "section": "s25",
    "label": "Not added",
    "order": 20,
@@ -1218,6 +1288,7 @@
   },
   {
    "id": "p37",
+   "code": "PFAS-01",
    "section": "s26",
    "label": "Not formulated with PFAS (OECD 2021)",
    "order": 10,
@@ -1239,6 +1310,7 @@
   },
   {
    "id": "p38",
+   "code": "LIST-01",
    "section": "s27",
    "label": "IEC 61249-2-21 halogens",
    "order": 10,
@@ -1260,6 +1332,7 @@
   },
   {
    "id": "p39",
+   "code": "SUB-INTRO-01",
    "section": "s29",
    "label": "Not intentionally used",
    "order": 10,
@@ -1281,6 +1354,7 @@
   },
   {
    "id": "p40",
+   "code": "SUB-LIST-01",
    "section": "s30",
    "label": "Abietic acid",
    "order": 10,
@@ -1302,6 +1376,7 @@
   },
   {
    "id": "p41",
+   "code": "SUB-LIST-02",
    "section": "s30",
    "label": "Acrylamide",
    "order": 20,
@@ -1323,6 +1398,7 @@
   },
   {
    "id": "p42",
+   "code": "SUB-LIST-03",
    "section": "s30",
    "label": "Acrylonitrile, acrylonitrile co-polymers, or Polyacrylonitrile (PAN)",
    "order": 30,
@@ -1344,6 +1420,7 @@
   },
   {
    "id": "p43",
+   "code": "SUB-LIST-04",
    "section": "s30",
    "label": "Aflatoxin and Mycotoxin; or derivates of these substances",
    "order": 40,
@@ -1365,6 +1442,7 @@
   },
   {
    "id": "p44",
+   "code": "SUB-LIST-05",
    "section": "s30",
    "label": "Alkylphenols",
    "order": 50,
@@ -1386,6 +1464,7 @@
   },
   {
    "id": "p45",
+   "code": "SUB-LIST-06",
    "section": "s30",
    "label": "Alkylphenol Ethoxylates, including nonylphenol ethoxylate and octyl…",
    "order": 60,
@@ -1407,6 +1486,7 @@
   },
   {
    "id": "p46",
+   "code": "SUB-LIST-07",
    "section": "s30",
    "label": "Allergens, including but not limited to those listed in EU Regulati…",
    "order": 70,
@@ -1428,6 +1508,7 @@
   },
   {
    "id": "p47",
+   "code": "SUB-LIST-08",
    "section": "s30",
    "label": "Aromatic amines",
    "order": 80,
@@ -1449,6 +1530,7 @@
   },
   {
    "id": "p48",
+   "code": "SUB-LIST-09",
    "section": "s30",
    "label": "Asbestos",
    "order": 90,
@@ -1470,6 +1552,7 @@
   },
   {
    "id": "p49",
+   "code": "SUB-LIST-10",
    "section": "s30",
    "label": "Azo and azoxyalkyl compounds (e.g. Azodicarbonamide)",
    "order": 100,
@@ -1491,6 +1574,7 @@
   },
   {
    "id": "p50",
+   "code": "SUB-LIST-11",
    "section": "s30",
    "label": "Benzophenone",
    "order": 110,
@@ -1512,6 +1596,7 @@
   },
   {
    "id": "p51",
+   "code": "SUB-LIST-12",
    "section": "s30",
    "label": "2,2-Bis(4-hydroxyphenyl)propane bis(2,3-epoxypropyl) ether (BADGE),…",
    "order": 120,
@@ -1533,6 +1618,7 @@
   },
   {
    "id": "p52",
+   "code": "SUB-LIST-13",
    "section": "s30",
    "label": "Biocides (e.g. as defined by Biocidal Products Regulation (BPR) 528…",
    "order": 130,
@@ -1554,6 +1640,7 @@
   },
   {
    "id": "p53",
+   "code": "SUB-LIST-14",
    "section": "s30",
    "label": "Bisphenol compounds, including but not limited to: BPA, BPB, BPC, B…",
    "order": 140,
@@ -1575,6 +1662,7 @@
   },
   {
    "id": "p54",
+   "code": "SUB-LIST-15",
    "section": "s30",
    "label": "Brominated or halogenated flame retardants",
    "order": 150,
@@ -1596,6 +1684,7 @@
   },
   {
    "id": "p55",
+   "code": "SUB-LIST-16",
    "section": "s30",
    "label": "Butylated Hydroxytoluene (BHT), Butylated Hydroxyanisole (BHA), and…",
    "order": 160,
@@ -1617,6 +1706,7 @@
   },
   {
    "id": "p56",
+   "code": "SUB-LIST-17",
    "section": "s30",
    "label": "Chlorofluorocarbons (CFC), hydrochlorofluorocarbons (HCFC), hydrofl…",
    "order": 170,
@@ -1638,6 +1728,7 @@
   },
   {
    "id": "p57",
+   "code": "SUB-LIST-18",
    "section": "s30",
    "label": "Chlorinated paraffins, Chlorinated hydrocarbons",
    "order": 180,
@@ -1659,6 +1750,7 @@
   },
   {
    "id": "p58",
+   "code": "SUB-LIST-19",
    "section": "s30",
    "label": "Cobalt (CAS RN® 7440-48-4)",
    "order": 190,
@@ -1680,6 +1772,7 @@
   },
   {
    "id": "p59",
+   "code": "SUB-LIST-20",
    "section": "s30",
    "label": "Colophony (also known as wood rosin, gum rosin, tree rosin or yello…",
    "order": 200,
@@ -1701,6 +1794,7 @@
   },
   {
    "id": "p60",
+   "code": "SUB-LIST-21",
    "section": "s30",
    "label": "Colorants, dyes or pigments e.g. Green 7 CAS No.® 1328-53-6, Green…",
    "order": 210,
@@ -1722,6 +1816,7 @@
   },
   {
    "id": "p61",
+   "code": "SUB-LIST-22",
    "section": "s30",
    "label": "Cyanuric acid",
    "order": 220,
@@ -1743,6 +1838,7 @@
   },
   {
    "id": "p62",
+   "code": "SUB-LIST-23",
    "section": "s30",
    "label": "Di(ethylhexyl) adipate (DEHA), diethyl hydroxyl amine (DEHA), or di…",
    "order": 230,
@@ -1764,6 +1860,7 @@
   },
   {
    "id": "p63",
+   "code": "SUB-LIST-24",
    "section": "s30",
    "label": "Dimethylfumarate (DMF)",
    "order": 240,
@@ -1785,6 +1882,7 @@
   },
   {
    "id": "p64",
+   "code": "SUB-LIST-25",
    "section": "s30",
    "label": "1,4 dioxane (CAS RN® 123-91-1)",
    "order": 250,
@@ -1806,6 +1904,7 @@
   },
   {
    "id": "p65",
+   "code": "SUB-LIST-26",
    "section": "s30",
    "label": "Dioxins or furans; or derivatives of these substances",
    "order": 260,
@@ -1827,6 +1926,7 @@
   },
   {
    "id": "p66",
+   "code": "SUB-LIST-27",
    "section": "s30",
    "label": "Dyes: See Colorants",
    "order": 270,
@@ -1848,6 +1948,7 @@
   },
   {
    "id": "p67",
+   "code": "SUB-LIST-28",
    "section": "s30",
    "label": "Endocrine disruptors e.g. Alkylphenol ethoxylate (APE), Nonylphenol…",
    "order": 280,
@@ -1869,6 +1970,7 @@
   },
   {
    "id": "p68",
+   "code": "SUB-LIST-29",
    "section": "s30",
    "label": "Epoxy derivatives listed in EU Directives 2002/16/EC and 1895/2005",
    "order": 290,
@@ -1890,6 +1992,7 @@
   },
   {
    "id": "p69",
+   "code": "SUB-LIST-30",
    "section": "s30",
    "label": "Epoxidized Soybean Oil (ESO)",
    "order": 300,
@@ -1911,6 +2014,7 @@
   },
   {
    "id": "p70",
+   "code": "SUB-LIST-31",
    "section": "s30",
    "label": "Ethylene oxide (CAS RN® 75-21-8)",
    "order": 310,
@@ -1932,6 +2036,7 @@
   },
   {
    "id": "p71",
+   "code": "SUB-LIST-32",
    "section": "s30",
    "label": "Extended Minerals: cobalt, mica, graphite, lithium, nickel, copper",
    "order": 320,
@@ -1953,6 +2058,7 @@
   },
   {
    "id": "p72",
+   "code": "SUB-LIST-33",
    "section": "s30",
    "label": "FDA Banned Food Additives: benzophenone, ethyl acrylate, eugenyl me…",
    "order": 330,
@@ -1974,6 +2080,7 @@
   },
   {
    "id": "p73",
+   "code": "SUB-LIST-34",
    "section": "s30",
    "label": "Formaldehyde (for additional information related to aldehydes and p…",
    "order": 340,
@@ -1995,6 +2102,7 @@
   },
   {
    "id": "p74",
+   "code": "SUB-LIST-35",
    "section": "s30",
    "label": "Fungicides, preservatives (for the purpose of preserving food in pa…",
    "order": 350,
@@ -2016,6 +2124,7 @@
   },
   {
    "id": "p75",
+   "code": "SUB-LIST-36",
    "section": "s30",
    "label": "Genetically modified organisms (GMO)",
    "order": 360,
@@ -2037,6 +2146,7 @@
   },
   {
    "id": "p76",
+   "code": "SUB-LIST-37",
    "section": "s30",
    "label": "Human materials, derivatives of human materials, blood, blood plasm…",
    "order": 370,
@@ -2058,6 +2168,7 @@
   },
   {
    "id": "p77",
+   "code": "SUB-LIST-38",
    "section": "s30",
    "label": "Isocyanates",
    "order": 380,
@@ -2079,6 +2190,7 @@
   },
   {
    "id": "p78",
+   "code": "SUB-LIST-39",
    "section": "s30",
    "label": "Melamine",
    "order": 390,
@@ -2100,6 +2212,7 @@
   },
   {
    "id": "p79",
+   "code": "SUB-LIST-40",
    "section": "s30",
    "label": "Methyl bromide",
    "order": 400,
@@ -2121,6 +2234,7 @@
   },
   {
    "id": "p80",
+   "code": "SUB-LIST-41",
    "section": "s30",
    "label": "Mica, natural (CAS RN® 12001-26-2)",
    "order": 410,
@@ -2142,6 +2256,7 @@
   },
   {
    "id": "p81",
+   "code": "SUB-LIST-42",
    "section": "s30",
    "label": "Microorganisms, yeast, or bacteria not intentionally contained",
    "order": 420,
@@ -2163,6 +2278,7 @@
   },
   {
    "id": "p82",
+   "code": "SUB-LIST-43",
    "section": "s30",
    "label": "Mineral Oil Saturated Hydrocarbons (MOSH) or Mineral Oil Aromatic H…",
    "order": 430,
@@ -2184,6 +2300,7 @@
   },
   {
    "id": "p83",
+   "code": "SUB-LIST-44",
    "section": "s30",
    "label": "Natural rubber latex, dry natural rubber, or synthetic latex",
    "order": 440,
@@ -2205,6 +2322,7 @@
   },
   {
    "id": "p84",
+   "code": "SUB-LIST-45",
    "section": "s30",
    "label": "Nonyl phenol (NP)",
    "order": 450,
@@ -2226,6 +2344,7 @@
   },
   {
    "id": "p85",
+   "code": "SUB-LIST-46",
    "section": "s30",
    "label": "Nitrites, Nitrates, Nitrosamines, Nitrosamines impurities: N-nitros…",
    "order": 460,
@@ -2247,6 +2366,7 @@
   },
   {
    "id": "p86",
+   "code": "SUB-LIST-47",
    "section": "s30",
    "label": "Nitrocellulose",
    "order": 470,
@@ -2268,6 +2388,7 @@
   },
   {
    "id": "p87",
+   "code": "SUB-LIST-48",
    "section": "s30",
    "label": "Optical brighteners",
    "order": 480,
@@ -2289,6 +2410,7 @@
   },
   {
    "id": "p88",
+   "code": "SUB-LIST-49",
    "section": "s30",
    "label": "Organotin compounds",
    "order": 490,
@@ -2310,6 +2432,7 @@
   },
   {
    "id": "p89",
+   "code": "SUB-LIST-50",
    "section": "s30",
    "label": "Ozone-depleting chemicals",
    "order": 500,
@@ -2331,6 +2454,7 @@
   },
   {
    "id": "p90",
+   "code": "SUB-LIST-51",
    "section": "s30",
    "label": "Parabens (e.g. ethyl paraben, propyl paraben, butyl paraben)",
    "order": 510,
@@ -2352,6 +2476,7 @@
   },
   {
    "id": "p91",
+   "code": "SUB-LIST-52",
    "section": "s30",
    "label": "Pesticides, fungicides, and rodenticides",
    "order": 520,
@@ -2373,6 +2498,7 @@
   },
   {
    "id": "p92",
+   "code": "SUB-LIST-53",
    "section": "s30",
    "label": "Photoinitiators, including: benzophenone, hydroxybenzophenone, and…",
    "order": 530,
@@ -2394,6 +2520,7 @@
   },
   {
    "id": "p93",
+   "code": "SUB-LIST-54",
    "section": "s30",
    "label": "Plasticizers",
    "order": 540,
@@ -2415,6 +2542,7 @@
   },
   {
    "id": "p94",
+   "code": "SUB-LIST-55",
    "section": "s30",
    "label": "Polycyclic aromatic hydrocarbons (PAH), also called polyaromatic hy…",
    "order": 550,
@@ -2436,6 +2564,7 @@
   },
   {
    "id": "p95",
+   "code": "SUB-LIST-56",
    "section": "s30",
    "label": "Polybrominated Diphenyl Ethers (PBDEs) included: decaBDE, octaBDE,…",
    "order": 560,
@@ -2457,6 +2586,7 @@
   },
   {
    "id": "p96",
+   "code": "SUB-LIST-57",
    "section": "s30",
    "label": "Polycarbonates",
    "order": 570,
@@ -2478,6 +2608,7 @@
   },
   {
    "id": "p97",
+   "code": "SUB-LIST-58",
    "section": "s30",
    "label": "Polychlorinated and Polybrominated Biphenyls (PCBs and PBBs)",
    "order": 580,
@@ -2499,6 +2630,7 @@
   },
   {
    "id": "p98",
+   "code": "SUB-LIST-59",
    "section": "s30",
    "label": "Polychlorinated and Polybrominated Terphenyls (PCTs and PBTs)",
    "order": 590,
@@ -2520,6 +2652,7 @@
   },
   {
    "id": "p99",
+   "code": "SUB-LIST-60",
    "section": "s30",
    "label": "Radioactive Substances: No radiation sources are used to alter the…",
    "order": 600,
@@ -2541,6 +2674,7 @@
   },
   {
    "id": "p100",
+   "code": "SUB-LIST-61",
    "section": "s30",
    "label": "Recycled materials (i.e. No post-consumer recycled materials utiliz…",
    "order": 610,
@@ -2562,6 +2696,7 @@
   },
   {
    "id": "p101",
+   "code": "SUB-LIST-62",
    "section": "s30",
    "label": "Silicone a.k.a. Polydimethylsiloxane (PDMS) or Silicone Oil CAS No.…",
    "order": 620,
@@ -2583,6 +2718,7 @@
   },
   {
    "id": "p102",
+   "code": "SUB-LIST-63",
    "section": "s30",
    "label": "Siloxanes not intentionally contained",
    "order": 630,
@@ -2604,6 +2740,7 @@
   },
   {
    "id": "p103",
+   "code": "SUB-LIST-64",
    "section": "s30",
    "label": "Sulfonamides",
    "order": 640,
@@ -2625,6 +2762,7 @@
   },
   {
    "id": "p104",
+   "code": "SUB-LIST-65",
    "section": "s30",
    "label": "Talc (CAS RN® 14807-96-6)",
    "order": 650,
@@ -2646,6 +2784,7 @@
   },
   {
    "id": "p105",
+   "code": "SUB-LIST-66",
    "section": "s30",
    "label": "Triclosan (2,4,4’-trichloro-2’-hydroxydiphenylether), Triclocarban",
    "order": 660,
@@ -2667,6 +2806,7 @@
   },
   {
    "id": "p106",
+   "code": "SUB-LIST-67",
    "section": "s30",
    "label": "Tris-Nonylphenol Phosphite (TNPP)",
    "order": 670,
@@ -2688,6 +2828,7 @@
   },
   {
    "id": "p107",
+   "code": "SUB-LIST-68",
    "section": "s30",
    "label": "Vinylidene chloride (Dichloroethene), Vinyl Chloride Monomer (VCM),…",
    "order": 680,
@@ -2709,6 +2850,7 @@
   },
   {
    "id": "p108",
+   "code": "SUB-CLOSE-01",
    "section": "s31",
    "label": "Refer to appendix",
    "order": 10,
@@ -2730,6 +2872,7 @@
   },
   {
    "id": "p109",
+   "code": "APX-01",
    "section": "s32",
    "label": "Marlex® Polyethylene appendix",
    "order": 10,
@@ -2751,6 +2894,7 @@
   },
   {
    "id": "p110",
+   "code": "APX-02",
    "section": "s32",
    "label": "Marlex® Polypropylene appendix",
    "order": 20,
@@ -2772,6 +2916,7 @@
   },
   {
    "id": "p111",
+   "code": "DISC-01",
    "section": "s33",
    "label": "CPChem + Saudi Polymers (SPCo)",
    "order": 10,
@@ -2793,6 +2938,7 @@
   },
   {
    "id": "p112",
+   "code": "DISC-02",
    "section": "s33",
    "label": "CPChem only",
    "order": 20,
@@ -2814,6 +2960,7 @@
   },
   {
    "id": "p113",
+   "code": "ADDR-01",
    "section": "s34",
    "label": "Chevron Phillips Chemical Company LP",
    "order": 10,
@@ -2835,6 +2982,7 @@
   },
   {
    "id": "p114",
+   "code": "ADDR-02",
    "section": "s34",
    "label": "Saudi Polymers Company (SPCo)",
    "order": 20,

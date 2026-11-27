@@ -94,3 +94,5 @@ code{background:#eef1f4;border-radius:4px;padding:1px 5px;font-size:12.5px}
 .who-chip img{width:22px;height:22px;border-radius:50%}
 .linkish{background:none;border:0;color:var(--brand);cursor:pointer;padding:0;font:inherit}
 .linkish:hover{text-decoration:underline}
+code.pcode{font-family:Consolas,"SF Mono",Menlo,monospace;font-size:12px;background:#e8eff8;color:#1f4e8c;border-radius:4px;padding:1px 6px;white-space:nowrap}
+code.pcode.big{font-size:17px;padding:2px 8px;vertical-align:2px}

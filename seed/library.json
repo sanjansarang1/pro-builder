@@ -1,0 +1,2858 @@
+{
+ "schema": 1,
+ "settings": {
+  "docTitle": "Product Regulatory Overview (PRO)",
+  "docSubtitle": "Chemical Control – Chem Compliance",
+  "productsNote": "Please note that the terms “product” or “products” noted below refer to this table.",
+  "filePrefix": "PRO_CC",
+  "fourEyes": false,
+  "approvers": []
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "parent": null,
+   "title": "Chemical Inventories",
+   "order": 10,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s2",
+   "parent": "s1",
+   "title": "AUSTRALIA",
+   "order": 10,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s3",
+   "parent": "s1",
+   "title": "CANADA",
+   "order": 20,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s4",
+   "parent": "s1",
+   "title": "PEOPLE'S REPUBLIC OF CHINA",
+   "order": 30,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s5",
+   "parent": "s1",
+   "title": "EUROPEAN UNION",
+   "order": 40,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s6",
+   "parent": "s1",
+   "title": "SWITZERLAND",
+   "order": 50,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s7",
+   "parent": "s1",
+   "title": "JAPAN",
+   "order": 60,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s8",
+   "parent": "s1",
+   "title": "KOREA",
+   "order": 70,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s9",
+   "parent": "s1",
+   "title": "NEW ZEALAND",
+   "order": 80,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s10",
+   "parent": "s1",
+   "title": "PHILIPPINES",
+   "order": 90,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s11",
+   "parent": "s1",
+   "title": "TAIWAN",
+   "order": 100,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s12",
+   "parent": "s1",
+   "title": "TURKEY",
+   "order": 110,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s13",
+   "parent": "s1",
+   "title": "UNITED KINGDOM",
+   "order": 120,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s14",
+   "parent": "s1",
+   "title": "UNITED STATES",
+   "order": 130,
+   "heading": "inline",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s15",
+   "parent": null,
+   "title": "Regulation 1223/2009 of 2009-11-30 on Cosmetic Products",
+   "order": 20,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s16",
+   "parent": null,
+   "title": "EU Classification and Labeling/ CMR",
+   "order": 30,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": true,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s17",
+   "parent": null,
+   "title": "Plant/ Vegetal Materials",
+   "order": 40,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "Product-specific. Leave empty to omit the section.",
+   "active": true
+  },
+  {
+   "id": "s18",
+   "parent": null,
+   "title": "California’s Safe Drinking Water and Toxic Enforcement Act of 1986 (Proposition 65)",
+   "order": 50,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": true,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s19",
+   "parent": null,
+   "title": "Consumer Product Safety Improvement Act of 2008 (H.R. 4040)",
+   "order": 60,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s20",
+   "parent": null,
+   "title": "Heavy metals, RoHS, WEEE, Waste packaging, CONEG",
+   "order": 70,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s21",
+   "parent": null,
+   "title": "European Chemicals Agency (ECHA) Substances of Concern",
+   "order": 80,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": true,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s22",
+   "parent": null,
+   "title": "UK REACH (HSE) Substances of Concern",
+   "order": 90,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": true,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s23",
+   "parent": null,
+   "title": "Canadian Environmental Protection Act (CEPA) “Challenge” Substances",
+   "order": 100,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s24",
+   "parent": null,
+   "title": "Toys",
+   "order": 110,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s25",
+   "parent": null,
+   "title": "Phthalates",
+   "order": 120,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "The catalyst option needs the product field phthalate_ppm.",
+   "active": true
+  },
+  {
+   "id": "s26",
+   "parent": null,
+   "title": "PFAS",
+   "order": 130,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": true,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s27",
+   "parent": null,
+   "title": "Regulatory or Industry Lists",
+   "order": 140,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s28",
+   "parent": null,
+   "title": "Substances and Chemicals",
+   "order": 150,
+   "heading": "heading",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s29",
+   "parent": "s28",
+   "title": "Introduction",
+   "order": 10,
+   "heading": "none",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s30",
+   "parent": "s28",
+   "title": "Substance list",
+   "order": 20,
+   "heading": "none",
+   "multi": true,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "Tick every substance that may be listed as not intentionally used.",
+   "active": true
+  },
+  {
+   "id": "s31",
+   "parent": "s28",
+   "title": "Closing note",
+   "order": 30,
+   "heading": "none",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s32",
+   "parent": null,
+   "title": "PRO Appendix",
+   "order": 160,
+   "heading": "none",
+   "multi": false,
+   "bullets": true,
+   "required": false,
+   "aliases": [
+    ".*PRO Appendix\\s*$"
+   ],
+   "guidance": "Pick the appendix for the product family. The heading is part of the phrase.",
+   "active": true
+  },
+  {
+   "id": "s33",
+   "parent": null,
+   "title": "Customer responsibility and disclaimer",
+   "order": 170,
+   "heading": "none",
+   "multi": false,
+   "bullets": true,
+   "required": true,
+   "aliases": [
+    "^It is the responsibility of the customer to check compliance",
+    "^Disclaimer:"
+   ],
+   "guidance": "",
+   "active": true
+  },
+  {
+   "id": "s34",
+   "parent": null,
+   "title": "Addresses",
+   "order": 180,
+   "heading": "none",
+   "multi": true,
+   "bullets": false,
+   "required": true,
+   "aliases": [
+    "^Address:"
+   ],
+   "guidance": "",
+   "active": true
+  }
+ ],
+ "phrases": [
+  {
+   "id": "p1",
+   "section": "s2",
+   "label": "On or in compliance",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Australian Inventory of Industrial Chemicals (AIIC): On or in compliance with the inventory.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "section": "s2",
+   "label": "Not in compliance",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Australian Inventory of Industrial Chemicals (AIIC): Not in compliance with the inventory.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "section": "s3",
+   "label": "On or in compliance",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Domestic Substances List (DSL): On or in compliance with the inventory.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "section": "s3",
+   "label": "Not in compliance",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Domestic Substances List (DSL): Not in compliance with the inventory.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "section": "s4",
+   "label": "On or in compliance",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Inventory of Existing Chemical Substances (IECSC): On or in compliance with the inventory.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "section": "s4",
+   "label": "Not in compliance",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Inventory of Existing Chemical Substances (IECSC): Not in compliance with the inventory.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "section": "s5",
+   "label": "REACH full compliance",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product is in full compliance according to REACH regulation 1907/2006/EC. Registration number(s) shown on the EU SDS are specific for CPChem entities",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "section": "s6",
+   "label": "On or in compliance",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "On or in compliance with the inventory",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "section": "s7",
+   "label": "On or in compliance",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Existing & New Chemical Substances (ENCS) Inventory: On or in compliance with the inventory.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "section": "s7",
+   "label": "Not in compliance",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Existing & New Chemical Substances (ENCS) Inventory: Not in compliance with the inventory.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "section": "s8",
+   "label": "Not in compliance",
+   "order": 10,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Existing Chemicals List (ECL): Not in compliance with the inventory.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "section": "s8",
+   "label": "On or in compliance",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Existing Chemicals List (ECL): On or in compliance with the inventory.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "section": "s9",
+   "label": "On or in compliance",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Inventory of Chemical Substances (NZIoC): On or in compliance with the inventory.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "section": "s9",
+   "label": "Not in compliance",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Inventory of Chemical Substances (NZIoC): Not in compliance with the inventory.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "section": "s10",
+   "label": "On or in compliance",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Philippine Inventory of Chemicals and Chemical Substances (PICCS): On or in compliance with the inventory.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "section": "s10",
+   "label": "Not in compliance",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Philippine Inventory of Chemicals and Chemical Substances (PICCS): Not in compliance with the inventory.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "section": "s11",
+   "label": "On or in compliance",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Taiwan Chemical Substance Inventory (TCSI); On the inventory or in compliance with the inventory. Further registrations may apply.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "section": "s12",
+   "label": "KKDIK pre-registered",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product has been pre-registered according to according to KKDIK (Turkey-REACH).",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "section": "s13",
+   "label": "UK REACH registered",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product has been registered according to Regulation (EC) No. 1907/2006 (REACH) as amended by UK Statutory Instruments. Registration numbers are specific for CPChem^1^ entities",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "section": "s14",
+   "label": "On or in compliance",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "On or in compliance with the active portion of the Toxic Substances Control Act (TSCA) Chemical Inventory",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p21",
+   "section": "s14",
+   "label": "Not in compliance",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Not on the active portion of the Toxic Substances Control Act (TSCA) Chemical Inventory",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p22",
+   "section": "s15",
+   "label": "Raw material, not finished cosmetic",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product is supplied as a raw material and is not a finished cosmetic product as defined in Regulation (EC) No 1223/2009; CPChem is not the Responsible Person, and responsibility for cosmetic regulatory compliance rests with the manufacturer or importer of the finished cosmetic product placed on the EU market. To the best of our knowledge, any Annex II or Annex III substances, if present, would only be expected to occur at low concentrations resulting from raw materials or the manufacturing process. If anything more specific is needed, please contact CPChem US Technical.\nThe substances added or amended by Regulation (EU) 2026/78 to Annex II and Annex III of Regulation (EC) No 1223/2009 are not intentionally used as raw materials or additives in the manufacture of each listed product.\nIt is the responsibility of the final article manufacturer to verify that the finished article meets both the technical and regulatory requirements of the intended application.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p23",
+   "section": "s16",
+   "label": "Not dangerous, no CMR",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product is not a dangerous substance according to Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures.\nEach product, as shipped, does not contain carcinogenic, mutagenic or toxic to reproduction (CMR) substances of category 1A, 1B, or 2 above classification limits in accordance with Part 3 of Annex VI to Regulation (EC) No 1272/2008 of the European Parliament and of the Council. If further information is needed, please contact the CPChem US technical representative.\nIt is the responsibility of the final article manufacturer to verify that the finished article meets both the technical and regulatory requirements of the intended application.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p24",
+   "section": "s17",
+   "label": "Palm oil derived, not RSPO certified",
+   "order": 10,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "This product utilizes a substance that is derived from palm oil. The sourcing is not currently confirmed as Roundtable on Sustainable Palm Oil (RSPO) certified.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "section": "s17",
+   "label": "Palm oil derived, RSPO certified",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "This product utilizes a substance that is derived from palm oil. The sourcing is confirmed as Roundtable on Sustainable Palm Oil (RSPO) certified.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p26",
+   "section": "s18",
+   "label": "No listed substances",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product, as shipped, does not contain any carcinogens or reproductive toxins presently known by the State of California to cause cancer or reproductive toxicity at a level of exposure subject to the requirements of California Proposition 65. See following link for latest review date per most recent Prop 65 update.\nhttps://www.cpchem.com/who-we-are/environment-health-safety-security/regulatory-information\n(SELECT Prop 65 Update)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p27",
+   "section": "s19",
+   "label": "No lead or phthalates",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product does not contain lead and phthalates. It therefore complies with the relevant sections of the Consumer Product Safety Improvement Act of 2008 (H.R. 4040).",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "section": "s20",
+   "label": "Standard statement incl. PPWR",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "No heavy metals (i.e., antimony, arsenic, barium, cadmium, chromium, lead, mercury, selenium, or silver) are purposely added to each product in quantities that would violate governmental guidelines. The summation of lead, cadmium, mercury, and hexavalent chromium in this product is less than the CONEG regulatory limit of 100 ppm. No polybrominated biphenyls (PBB), polybrominated diphenyl ethers (PBDE), deca brominated diphenyl ethers (Deca BDE), or phthalates are intentionally added to this product. Each product therefore meets the relevant requirements of the following Directives or Regulations:\n- Directive (EU) 2017/2102, 2015/863/EU, 2011/65/EU and 2002/95/EC (RoHS)\n- China RoHS directive SJ/T 11363-2006\n- 2002/96/EC and 2012/19/EU (WEEE)\n- 2000/53/EC (ELV)\n- USA CONEG Regulation / Model Toxics in Packaging Legislation\n- California Toxics in Packaging Prevention Act\nRegarding EU 2025/40 PPWR (Packaging and Packaging Waste Regulation; replacing 94/62/EC; 2005/20/EC, and 2013/2/EU) Article 5 points 4 (on metals) and 5(c), on fluorine, please see the letter available via the following link: Regulatory Information | Chevron Phillips Chemical",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p29",
+   "section": "s21",
+   "label": "No SVHC; Annex XVII entry 78 applies",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product does not contain in a concentration above 0.1% w/w any Substances of Very High Concern (SVHC) as listed on the candidate list published by ECHA as of dated in the link below. This product, as shipped, does not contain substances with applicable restrictions (but there are conditions per entry listed below) under REACH Annex XVII (Restricted Substances List) or subject to authorization under REACH Annex XIV (Authorization List). The product supplied is subject to conditions laid down by entry 78 of Annex XVII to Regulation (EC) No 1907/2006 of the European Parliament and of the Council.\nhttps://www.cpchem.com/who-we-are/environment-health-safety-security/regulatory-information\n(SELECT MARLEX® PE under the SVHC list heading for updated SVHC statement)\n(SELECT Appendix MARLEX® PE for additional statement on microplastics (EU) 2023/2055)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p30",
+   "section": "s21",
+   "label": "No SVHC; no Annex XVII conditions",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product does not contain in a concentration above 0.1% w/w any Substances of Very High Concern (SVHC) as listed on the candidate list published by ECHA as of dated in the link below. This product, as shipped, does not contain substances with applicable restrictions under REACH Annex XVII (Restricted Substances List) or subject to authorization under REACH Annex XIV (Authorization List).\nhttps://www.cpchem.com/who-we-are/environment-health-safety-security/regulatory-information\n(SELECT MARLEX® PE under the SVHC list heading for updated SVHC statement)",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p31",
+   "section": "s22",
+   "label": "No UK SVHC",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product does not contain in a concentration above 0.1% w/w Substances of Very High Concern (SVHC) as listed on the candidate list published by UK’s Health and Safety Executive (HSE) as of this date UK REACH Candidate List of substances of very high concern (SVHCs) for authorisation\nTo the best of our knowledge, each product, as shipped, does not contain substances listed in UK REACH Annex XIV or Annex XVII above applicable regulatory thresholds.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p32",
+   "section": "s23",
+   "label": "Not intentionally contained",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product, as shipped, does not intentionally contain high priority chemical substances listed on the “Challenge” Substance Batches as issued by CEPA.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p33",
+   "section": "s24",
+   "label": "Complies with ASTM F963 / EN 71",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product complies with the requirements of ASTM F963, EN 71-3, EN71-9, EU Directives 2005/84/EC and 2009/48EC. Regarding EU amendment EU 2025/2509 on toys, this product, as shipped, does not contain specific target organ toxicants (CAT 1), respiratory or skin sensitizers (CAT 1) substances above classification limits. See statements on the Appendix to the PRO on allergens, bisphenols, endocrine disruptors, fragrances, and nitrosamines not intentionally used as well as the statement below on PFAS. If anything further is needed, please contact CPChem US Technical.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p34",
+   "section": "s24",
+   "label": "Not evaluated for toys",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product has not been evaluated against toy safety requirements. If anything further is needed, please contact CPChem US Technical.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p35",
+   "section": "s25",
+   "label": "Not added; catalyst trace possible ({phthalate_ppm} ppm)",
+   "order": 10,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "No phthalates, including di-(2-ethylhexyl) phthalate (DEHP), dibutyl phthalate (DBP), benzyl butyl phthalate (BBP), diisononyl phthalate (DINP), diisodecyl phthalate (DIDP), and di-n-octyl phthalate (DnOP), are intentionally added as polymer additives to this product. However, based on the levels of phthalic esters used in the synthesis of the catalyst, there is a theoretical possibility that phthalic esters remain in the product at or around {phthalate_ppm} ppm.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p36",
+   "section": "s25",
+   "label": "Not added",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "No phthalates, including di-(2-ethylhexyl) phthalate (DEHP), dibutyl phthalate (DBP), benzyl butyl phthalate (BBP), diisononyl phthalate (DINP), diisodecyl phthalate (DIDP), and di-n-octyl phthalate (DnOP), are intentionally added as polymer additives to this product.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p37",
+   "section": "s26",
+   "label": "Not formulated with PFAS (OECD 2021)",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Each product is not formulated with the use of a PFAS (as defined^1^ by the OECD in 2021). However, trace amounts of PFAS may be present in the product incidentally due to other factors such as PFAS presence in the ambient external environment or in the supply chain. Chevron Phillips Chemical does not analyze for PFAS in its products and, therefore, cannot guarantee the absence of PFAS in its products.\nThe customer is responsible for determining whether its product meets regulatory requirements regarding PFAS content. Chevron Phillips Chemical does not have control over the final product manufactured by the customer.\n^1^ OECD (2021), Reconciling Terminology of the Universe of Per- and Polyfluoroalkyl Substances: Recommendations and Practical Guidance, OECD Series on Risk Management, RN 61, OECD Publishing, Paris.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p38",
+   "section": "s27",
+   "label": "IEC 61249-2-21 halogens",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "To the best of our knowledge, each product as shipped meets the following requirements as being within stipulated limits as listed as of this date:\n- Halogens within the International Electrochemical Commission (IEC) 61249-2-21.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p39",
+   "section": "s29",
+   "label": "Not intentionally used",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "None of the following substances are intentionally used as additives or raw materials in the manufacture of this product.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p40",
+   "section": "s30",
+   "label": "Abietic acid",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Abietic acid",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p41",
+   "section": "s30",
+   "label": "Acrylamide",
+   "order": 20,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Acrylamide",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p42",
+   "section": "s30",
+   "label": "Acrylonitrile, acrylonitrile co-polymers, or Polyacrylonitrile (PAN)",
+   "order": 30,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Acrylonitrile, acrylonitrile co-polymers, or Polyacrylonitrile (PAN)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p43",
+   "section": "s30",
+   "label": "Aflatoxin and Mycotoxin; or derivates of these substances",
+   "order": 40,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Aflatoxin and Mycotoxin; or derivates of these substances",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p44",
+   "section": "s30",
+   "label": "Alkylphenols",
+   "order": 50,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Alkylphenols",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p45",
+   "section": "s30",
+   "label": "Alkylphenol Ethoxylates, including nonylphenol ethoxylate and octyl…",
+   "order": 60,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Alkylphenol Ethoxylates, including nonylphenol ethoxylate and octylphenol ethoxylate",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p46",
+   "section": "s30",
+   "label": "Allergens, including but not limited to those listed in EU Regulati…",
+   "order": 70,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Allergens, including but not limited to those listed in EU Regulation 1169/2011, Directives 2000/13/EC, 2003/89/EC, and Section B.01.010.1 (1) of Canadian Regulation C.R.C., c. 870, and US FDA Food Allergen Labeling and Consumer Protection Act of 2004 (FALCPA) such as: peanuts, tree nuts, milk, eggs, wheat gluten, soybeans, sesame, fish and shellfish",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p47",
+   "section": "s30",
+   "label": "Aromatic amines",
+   "order": 80,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Aromatic amines",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p48",
+   "section": "s30",
+   "label": "Asbestos",
+   "order": 90,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Asbestos",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p49",
+   "section": "s30",
+   "label": "Azo and azoxyalkyl compounds (e.g. Azodicarbonamide)",
+   "order": 100,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Azo and azoxyalkyl compounds (e.g. Azodicarbonamide)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p50",
+   "section": "s30",
+   "label": "Benzophenone",
+   "order": 110,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Benzophenone",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p51",
+   "section": "s30",
+   "label": "2,2-Bis(4-hydroxyphenyl)propane bis(2,3-epoxypropyl) ether (BADGE),…",
+   "order": 120,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "2,2-Bis(4-hydroxyphenyl)propane bis(2,3-epoxypropyl) ether (BADGE), Bis (hydroxyphenyl)methane bis(2,3-epoxypropyl) ether (BFDGE), and/or Novolac glycidyl ethers (NOGE)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p52",
+   "section": "s30",
+   "label": "Biocides (e.g. as defined by Biocidal Products Regulation (BPR) 528…",
+   "order": 130,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Biocides (e.g. as defined by Biocidal Products Regulation (BPR) 528/2012 and 334/2014).",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p53",
+   "section": "s30",
+   "label": "Bisphenol compounds, including but not limited to: BPA, BPB, BPC, B…",
+   "order": 140,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Bisphenol compounds, including but not limited to: BPA, BPB, BPC, BPE, BPF, BPH, BPS, and BPZ",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p54",
+   "section": "s30",
+   "label": "Brominated or halogenated flame retardants",
+   "order": 150,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Brominated or halogenated flame retardants",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p55",
+   "section": "s30",
+   "label": "Butylated Hydroxytoluene (BHT), Butylated Hydroxyanisole (BHA), and…",
+   "order": 160,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Butylated Hydroxytoluene (BHT), Butylated Hydroxyanisole (BHA), and Tertiary butylhydroquinone (TBHQ)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p56",
+   "section": "s30",
+   "label": "Chlorofluorocarbons (CFC), hydrochlorofluorocarbons (HCFC), hydrofl…",
+   "order": 170,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Chlorofluorocarbons (CFC), hydrochlorofluorocarbons (HCFC), hydrofluorocarbons (HFC)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p57",
+   "section": "s30",
+   "label": "Chlorinated paraffins, Chlorinated hydrocarbons",
+   "order": 180,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Chlorinated paraffins, Chlorinated hydrocarbons",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p58",
+   "section": "s30",
+   "label": "Cobalt (CAS RN® 7440-48-4)",
+   "order": 190,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Cobalt (CAS RN® 7440-48-4)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p59",
+   "section": "s30",
+   "label": "Colophony (also known as wood rosin, gum rosin, tree rosin or yello…",
+   "order": 200,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Colophony (also known as wood rosin, gum rosin, tree rosin or yellow rosin CAS No.® 8050-09-7)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p60",
+   "section": "s30",
+   "label": "Colorants, dyes or pigments e.g. Green 7 CAS No.® 1328-53-6, Green…",
+   "order": 210,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Colorants, dyes or pigments e.g. Green 7 CAS No.® 1328-53-6, Green 36, Pigment Red 104 CAS No.® 12656-85-8, Yellow #5, CI Pigment Yellow 34 CAS No.® 1344-37-2, Yellow 138 CAS No.® 14302-13-7, Violet 23 CAS No.® 215247-95-3; EU resolution AP(89) not applicable, colorants not contained",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p61",
+   "section": "s30",
+   "label": "Cyanuric acid",
+   "order": 220,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Cyanuric acid",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p62",
+   "section": "s30",
+   "label": "Di(ethylhexyl) adipate (DEHA), diethyl hydroxyl amine (DEHA), or di…",
+   "order": 230,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Di(ethylhexyl) adipate (DEHA), diethyl hydroxyl amine (DEHA), or di(ethylhexyl)maleate (DEHM)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p63",
+   "section": "s30",
+   "label": "Dimethylfumarate (DMF)",
+   "order": 240,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Dimethylfumarate (DMF)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p64",
+   "section": "s30",
+   "label": "1,4 dioxane (CAS RN® 123-91-1)",
+   "order": 250,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "1,4 dioxane (CAS RN® 123-91-1)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p65",
+   "section": "s30",
+   "label": "Dioxins or furans; or derivatives of these substances",
+   "order": 260,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Dioxins or furans; or derivatives of these substances",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p66",
+   "section": "s30",
+   "label": "Dyes: See Colorants",
+   "order": 270,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Dyes: See Colorants",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p67",
+   "section": "s30",
+   "label": "Endocrine disruptors e.g. Alkylphenol ethoxylate (APE), Nonylphenol…",
+   "order": 280,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Endocrine disruptors e.g. Alkylphenol ethoxylate (APE), Nonylphenol ethoxylate (NPE), Octylphenol ethoxylate (OPE)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p68",
+   "section": "s30",
+   "label": "Epoxy derivatives listed in EU Directives 2002/16/EC and 1895/2005",
+   "order": 290,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Epoxy derivatives listed in EU Directives 2002/16/EC and 1895/2005",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p69",
+   "section": "s30",
+   "label": "Epoxidized Soybean Oil (ESO)",
+   "order": 300,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Epoxidized Soybean Oil (ESO)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p70",
+   "section": "s30",
+   "label": "Ethylene oxide (CAS RN® 75-21-8)",
+   "order": 310,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Ethylene oxide (CAS RN® 75-21-8)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p71",
+   "section": "s30",
+   "label": "Extended Minerals: cobalt, mica, graphite, lithium, nickel, copper",
+   "order": 320,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Extended Minerals: cobalt, mica, graphite, lithium, nickel, copper",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p72",
+   "section": "s30",
+   "label": "FDA Banned Food Additives: benzophenone, ethyl acrylate, eugenyl me…",
+   "order": 330,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "FDA Banned Food Additives: benzophenone, ethyl acrylate, eugenyl methyl ether, myrcene, pulegone, pyridine, styrene",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p73",
+   "section": "s30",
+   "label": "Formaldehyde (for additional information related to aldehydes and p…",
+   "order": 340,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Formaldehyde (for additional information related to aldehydes and processing see the SDS)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p74",
+   "section": "s30",
+   "label": "Fungicides, preservatives (for the purpose of preserving food in pa…",
+   "order": 350,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Fungicides, preservatives (for the purpose of preserving food in packaging), or fumigants",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p75",
+   "section": "s30",
+   "label": "Genetically modified organisms (GMO)",
+   "order": 360,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Genetically modified organisms (GMO)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p76",
+   "section": "s30",
+   "label": "Human materials, derivatives of human materials, blood, blood plasm…",
+   "order": 370,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Human materials, derivatives of human materials, blood, blood plasma, or blood products",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p77",
+   "section": "s30",
+   "label": "Isocyanates",
+   "order": 380,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Isocyanates",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p78",
+   "section": "s30",
+   "label": "Melamine",
+   "order": 390,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Melamine",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p79",
+   "section": "s30",
+   "label": "Methyl bromide",
+   "order": 400,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Methyl bromide",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p80",
+   "section": "s30",
+   "label": "Mica, natural (CAS RN® 12001-26-2)",
+   "order": 410,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Mica, natural (CAS RN® 12001-26-2)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p81",
+   "section": "s30",
+   "label": "Microorganisms, yeast, or bacteria not intentionally contained",
+   "order": 420,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Microorganisms, yeast, or bacteria not intentionally contained",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p82",
+   "section": "s30",
+   "label": "Mineral Oil Saturated Hydrocarbons (MOSH) or Mineral Oil Aromatic H…",
+   "order": 430,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Mineral Oil Saturated Hydrocarbons (MOSH) or Mineral Oil Aromatic Hydrocarbons (MOAH)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p83",
+   "section": "s30",
+   "label": "Natural rubber latex, dry natural rubber, or synthetic latex",
+   "order": 440,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Natural rubber latex, dry natural rubber, or synthetic latex",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p84",
+   "section": "s30",
+   "label": "Nonyl phenol (NP)",
+   "order": 450,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Nonyl phenol (NP)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p85",
+   "section": "s30",
+   "label": "Nitrites, Nitrates, Nitrosamines, Nitrosamines impurities: N-nitros…",
+   "order": 460,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Nitrites, Nitrates, Nitrosamines, Nitrosamines impurities: N-nitrosodimethylamine (NDMA), N-Nitrosodiethylamine (NDEA), N-diisopropylnitrosoamine (NDIPA), N-ethyl-N-isopropylnitrosoamine (NEIPA); or nitrosating reagent NaNO2.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p86",
+   "section": "s30",
+   "label": "Nitrocellulose",
+   "order": 470,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Nitrocellulose",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p87",
+   "section": "s30",
+   "label": "Optical brighteners",
+   "order": 480,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Optical brighteners",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p88",
+   "section": "s30",
+   "label": "Organotin compounds",
+   "order": 490,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Organotin compounds",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p89",
+   "section": "s30",
+   "label": "Ozone-depleting chemicals",
+   "order": 500,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Ozone-depleting chemicals",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p90",
+   "section": "s30",
+   "label": "Parabens (e.g. ethyl paraben, propyl paraben, butyl paraben)",
+   "order": 510,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Parabens (e.g. ethyl paraben, propyl paraben, butyl paraben)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p91",
+   "section": "s30",
+   "label": "Pesticides, fungicides, and rodenticides",
+   "order": 520,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Pesticides, fungicides, and rodenticides",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p92",
+   "section": "s30",
+   "label": "Photoinitiators, including: benzophenone, hydroxybenzophenone, and…",
+   "order": 530,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Photoinitiators, including: benzophenone, hydroxybenzophenone, and 4-methylbenzophenone, and Isopropylthioxanthone (ITX)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p93",
+   "section": "s30",
+   "label": "Plasticizers",
+   "order": 540,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Plasticizers",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p94",
+   "section": "s30",
+   "label": "Polycyclic aromatic hydrocarbons (PAH), also called polyaromatic hy…",
+   "order": 550,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Polycyclic aromatic hydrocarbons (PAH), also called polyaromatic hydrocarbons",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p95",
+   "section": "s30",
+   "label": "Polybrominated Diphenyl Ethers (PBDEs) included: decaBDE, octaBDE,…",
+   "order": 560,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Polybrominated Diphenyl Ethers (PBDEs) included: decaBDE, octaBDE, and pentaBDE",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p96",
+   "section": "s30",
+   "label": "Polycarbonates",
+   "order": 570,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Polycarbonates",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p97",
+   "section": "s30",
+   "label": "Polychlorinated and Polybrominated Biphenyls (PCBs and PBBs)",
+   "order": 580,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Polychlorinated and Polybrominated Biphenyls (PCBs and PBBs)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p98",
+   "section": "s30",
+   "label": "Polychlorinated and Polybrominated Terphenyls (PCTs and PBTs)",
+   "order": 590,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Polychlorinated and Polybrominated Terphenyls (PCTs and PBTs)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p99",
+   "section": "s30",
+   "label": "Radioactive Substances: No radiation sources are used to alter the…",
+   "order": 600,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Radioactive Substances: No radiation sources are used to alter the product characteristics.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p100",
+   "section": "s30",
+   "label": "Recycled materials (i.e. No post-consumer recycled materials utiliz…",
+   "order": 610,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Recycled materials (i.e. No post-consumer recycled materials utilized.)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p101",
+   "section": "s30",
+   "label": "Silicone a.k.a. Polydimethylsiloxane (PDMS) or Silicone Oil CAS No.…",
+   "order": 620,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Silicone a.k.a. Polydimethylsiloxane (PDMS) or Silicone Oil CAS No.® 63148-62-9 not intentionally contained",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p102",
+   "section": "s30",
+   "label": "Siloxanes not intentionally contained",
+   "order": 630,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Siloxanes not intentionally contained",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p103",
+   "section": "s30",
+   "label": "Sulfonamides",
+   "order": 640,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Sulfonamides",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p104",
+   "section": "s30",
+   "label": "Talc (CAS RN® 14807-96-6)",
+   "order": 650,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Talc (CAS RN® 14807-96-6)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p105",
+   "section": "s30",
+   "label": "Triclosan (2,4,4’-trichloro-2’-hydroxydiphenylether), Triclocarban",
+   "order": 660,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Triclosan (2,4,4’-trichloro-2’-hydroxydiphenylether), Triclocarban",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p106",
+   "section": "s30",
+   "label": "Tris-Nonylphenol Phosphite (TNPP)",
+   "order": 670,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Tris-Nonylphenol Phosphite (TNPP)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p107",
+   "section": "s30",
+   "label": "Vinylidene chloride (Dichloroethene), Vinyl Chloride Monomer (VCM),…",
+   "order": 680,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Vinylidene chloride (Dichloroethene), Vinyl Chloride Monomer (VCM), Polyvinyl Chloride (PVC), Polyvinylidene Dichloride (PVDC) or copolymers.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p108",
+   "section": "s31",
+   "label": "Refer to appendix",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Also refer to the Appendix to the PRO (link below) for additional substances not intentionally used. After referring to the Appendix, if additional information is needed on substances not used, please contact CPChem US Technical",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p109",
+   "section": "s32",
+   "label": "Marlex® Polyethylene appendix",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "## Marlex® Polyethylene PRO Appendix\nFor additional information, please see the following link.\nhttps://www.cpchem.com/who-we-are/environment-health-safety-security/regulatory-information\n(SELECT “Appendix: MARLEX® Polyethylene”)",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p110",
+   "section": "s32",
+   "label": "Marlex® Polypropylene appendix",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "## Marlex® Polypropylene PRO Appendix\nFor additional information, please see the following link.\nhttps://www.cpchem.com/who-we-are/environment-health-safety-security/regulatory-information\n(SELECT “Appendix: MARLEX® Polypropylene”)",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p111",
+   "section": "s33",
+   "label": "CPChem + Saudi Polymers (SPCo)",
+   "order": 10,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "It is the responsibility of the customer to check compliance of the final articles with the relevant legislative and applicable regulatory requirements including their restrictions.\n**Disclaimer:** Before using this product, the user is advised and cautioned to make its own determination and assessment of the safety and suitability of the product for the specific use in question and is further advised against relying on the information contained herein as it may relate to any specific use or application. It is the ultimate responsibility of the user to ensure that the product is suited and the information is applicable to the user's specific application. Chevron Phillips Chemical Company LP and Saudi Polymers Company (SPCo) do not make, and expressly disclaim, all warranties, including warranties of merchantability or fitness for a particular purpose, regardless of whether oral or written, express or implied, or allegedly arising from any usage of any trade or from any course of dealing in connection with the use of the information contained herein or the product itself. The user expressly assumes all risk and liability, whether based in contract, tort or otherwise, in connection with the use of the information contained herein or the product itself. Further, information contained herein is given without reference to any intellectual property issues, as well as federal, state or local laws which may be encountered in the use thereof. Such questions should be investigated by the user. Any reference to registered trademarks for CPChem (or joint venture) products generally refers to U.S. trademark registration of the same only, and trademark registrations in other jurisdictions may vary and should be confirmed by the user contacting its CPChem entity (or joint venture) representative.\nAdditional information on the health and safety aspects of our product is listed in the SDS of the product.",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p112",
+   "section": "s33",
+   "label": "CPChem only",
+   "order": 20,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "It is the responsibility of the customer to check compliance of the final articles with the relevant legislative and applicable regulatory requirements including their restrictions.\n**Disclaimer:** Before using this product, the user is advised and cautioned to make its own determination and assessment of the safety and suitability of the product for the specific use in question and is further advised against relying on the information contained herein as it may relate to any specific use or application. It is the ultimate responsibility of the user to ensure that the product is suited and the information is applicable to the user's specific application. Chevron Phillips Chemical Company LP do not make, and expressly disclaim, all warranties, including warranties of merchantability or fitness for a particular purpose, regardless of whether oral or written, express or implied, or allegedly arising from any usage of any trade or from any course of dealing in connection with the use of the information contained herein or the product itself. The user expressly assumes all risk and liability, whether based in contract, tort or otherwise, in connection with the use of the information contained herein or the product itself. Further, information contained herein is given without reference to any intellectual property issues, as well as federal, state or local laws which may be encountered in the use thereof. Such questions should be investigated by the user. Any reference to registered trademarks for CPChem (or joint venture) products generally refers to U.S. trademark registration of the same only, and trademark registrations in other jurisdictions may vary and should be confirmed by the user contacting its CPChem entity (or joint venture) representative.\nAdditional information on the health and safety aspects of our product is listed in the SDS of the product.",
+     "status": "draft",
+     "reason": "Sample alternative wording – review before use",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": null,
+     "approvedAt": null
+    }
+   ]
+  },
+  {
+   "id": "p113",
+   "section": "s34",
+   "label": "Chevron Phillips Chemical Company LP",
+   "order": 10,
+   "defaultInclude": true,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Address: Chevron Phillips Chemical Company LP, 9500 Lakeside Blvd., The Woodlands, TX 77381\nWebsite: http://www.cpchem.com/en-us/ehs/pages/productregulatoryoverviews.aspx",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "id": "p114",
+   "section": "s34",
+   "label": "Saudi Polymers Company (SPCo)",
+   "order": 20,
+   "defaultInclude": false,
+   "retired": false,
+   "created": "2026-11-27T00:00:00Z",
+   "versions": [
+    {
+     "n": 1,
+     "text": "Address: Saudi Polymers Company, P.O. Box 11221, Jubail Industrial City, Saudi Arabia 31961\nWebsite: https://saudipolymers.com/",
+     "status": "approved",
+     "reason": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "by": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "at": "2026-11-27T00:00:00Z",
+     "approvedBy": "Seed: HGX-030SP PRO Rev 2 (Sep 22, 2026)",
+     "approvedAt": "2026-11-27T00:00:00Z"
+    }
+   ]
+  }
+ ]
+}
